@@ -37,7 +37,7 @@ def sadelestir(metin):
 
 def grafik(d, baslik, birim, esikler=(), taban=None):
     """Tek serili zaman grafiği. esikler: (değer, etiket)"""
-    v = pd.DataFrame({"tarih": d["tarih"], "deger": d["deger"], "Tarih": d["tarih"].map(c.gun),
+    v = pd.DataFrame({"tarih": d["tarih"].dt.strftime("%Y-%m-%dT00:00:00"), "deger": d["deger"], "Tarih": d["tarih"].map(c.gun),
                       "Değer": [f"{c.sayi(x)} {birim}" for x in d["deger"]], "Kaynak": d["kaynak_adi"],
                       "yeni": d["kaynak"].isin(["elle_giris", "panelde_hesaplandi"])})
     degerler = list(v["deger"]) + [e for e, _ in esikler]
@@ -46,12 +46,13 @@ def grafik(d, baslik, birim, esikler=(), taban=None):
     y = alt.Y("deger:Q", title=None, scale=alt.Scale(domain=[max(0, alt_ - pay) if taban is None else taban, ust + pay],
                                                       nice=False, zero=False),
               axis=alt.Axis(tickCount=5, labelExpr="replace(datum.label, '.', ',')", grid=True))
-    aralik = [v["tarih"].min() - pd.Timedelta(days=60), v["tarih"].max() + pd.Timedelta(days=60)]
+    aralik = [d["tarih"].min() - pd.Timedelta(days=60), d["tarih"].max() + pd.Timedelta(days=60)]
     x = alt.X("tarih:T", title=None, scale=alt.Scale(domain=[t.isoformat() for t in aralik]),
               axis=alt.Axis(format="%m.%Y" if (aralik[1] - aralik[0]).days < 900 else "%Y",
                             tickCount="month" if (aralik[1] - aralik[0]).days < 300 else 8, grid=False, labelOverlap=True))
-    ipucu = ["Tarih", "Değer", "Kaynak"]
-    taban_ = alt.Chart(v).encode(x=x, y=y)
+    ipucu = ["Tarih:N", "Değer:N", "Kaynak:N"]
+    # veri grafiğin içine yazılır: eski Streamlit sürümleri ayrı gönderilen veriyi güncelleyemeyip boş grafik çiziyor
+    taban_ = alt.Chart(alt.Data(values=v.to_dict("records"))).encode(x=x, y=y)
     katman = [taban_.mark_line(color=MAVI, strokeWidth=2),
               taban_.mark_point(size=70, filled=True, color=MAVI, stroke="white", strokeWidth=2, opacity=1)
               .transform_filter("!datum.yeni").encode(tooltip=ipucu),
@@ -59,8 +60,8 @@ def grafik(d, baslik, birim, esikler=(), taban=None):
               .transform_filter("datum.yeni").encode(tooltip=ipucu),
               taban_.mark_point(size=500, opacity=0).encode(tooltip=ipucu)]
     if esikler:
-        e = alt.Chart(pd.DataFrame(esikler, columns=["deger", "etiket"])).encode(y="deger:Q")
-        katman = [e.mark_rule(color=GRI, strokeDash=[4, 4])] + katman + [e.mark_text(align="left", dx=4, dy=-8, fontSize=12, **stil).encode(text="etiket", x=alt.value(0))
+        e = alt.Chart(alt.Data(values=[{"deger": x, "etiket": y_} for x, y_ in esikler])).encode(y="deger:Q")
+        katman = [e.mark_rule(color=GRI, strokeDash=[4, 4])] + katman + [e.mark_text(align="left", dx=4, dy=-8, fontSize=12, **stil).encode(text="etiket:N", x=alt.value(0))
                                 for stil in (dict(color="white", stroke="white", strokeWidth=4), dict(color=YAZI))]
     ch = (alt.layer(*katman).properties(height=270, title=alt.Title(f"{baslik} ({birim})", anchor="start", fontSize=14))
           .configure_axis(gridColor=IZGARA, domainColor=IZGARA, tickColor=IZGARA, labelColor=YAZI, labelFontSize=12)
