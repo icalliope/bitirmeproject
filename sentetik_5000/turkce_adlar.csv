@@ -1,0 +1,839 @@
+﻿tur,kod,orijinal,turkce
+tani,224299000,Received higher education (finding),Yükseköğrenim görmüş
+tani,422650009,Social isolation (finding),Sosyal izolasyon
+tani,314529007,Medication review due (situation),İlaç gözden geçirme zamanı gelmiş
+tani,423315002,Limited social contact (finding),Sınırlı sosyal ilişki
+tani,82423001,Chronic pain (finding),Kronik ağrı
+tani,278860009,Chronic low back pain (finding),Kronik bel ağrısı
+tani,1121000119107,Chronic neck pain (finding),Kronik boyun ağrısı
+tani,266948004,Has a criminal record (finding),Sabıka kaydı var
+tani,73595000,Stress (finding),Stres
+tani,73438004,Unemployed (finding),İşsiz
+tani,160903007,Full-time employment (finding),Tam zamanlı çalışıyor
+tani,66383009,Gingivitis (disorder),Diş eti iltihabı (gingivit)
+tani,278598003,Leaking dental filling (finding),Diş dolgusunda sızıntı
+tani,444814009,Viral sinusitis (disorder),Viral sinüzit
+tani,195662009,Acute viral pharyngitis (disorder),Akut viral farenjit
+tani,162864005,Body mass index 30+ - obesity (finding),Obezite (BMI ≥ 30)
+tani,10509002,Acute bronchitis (disorder),Akut bronşit
+tani,741062008,Not in labor force (finding),İş gücüne dahil değil
+tani,706893006,Victim of intimate partner abuse (finding),Eş/partner şiddeti mağduru
+tani,125601008,Injury of knee (disorder),Diz yaralanması
+tani,30832001,Rupture of patellar tendon (disorder),Patellar tendon rüptürü
+tani,43878008,Streptococcal sore throat (disorder),Streptokoksik boğaz enfeksiyonu
+tani,714628002,Prediabetes (finding),Prediyabet
+tani,278558000,Dental filling lost (finding),Diş dolgusu düşmüş
+tani,160904001,Part-time employment (finding),Yarı zamanlı çalışıyor
+tani,72892002,Normal pregnancy (finding),Normal gebelik
+tani,398254007,Pre-eclampsia (disorder),Preeklampsi
+tani,80583007,Severe anxiety (panic) (finding),Şiddetli anksiyete (panik)
+tani,124171000119105,Chronic intractable migraine without aura (disorder),"Kronik dirençli migren, aurasız"
+tani,197927001,Recurrent urinary tract infection (disorder),Tekrarlayan idrar yolu enfeksiyonu
+tani,266934004,Transport problem (finding),Ulaşım sorunu
+tani,713458007,Lack of access to transportation (finding),Ulaşım olanağı yok
+tani,198992004,Eclampsia in pregnancy (disorder),Gebelikte eklampsi
+tani,19169002,Miscarriage in first trimester (disorder),Birinci trimesterde düşük
+tani,156073000,Complete miscarriage (disorder),Tam düşük
+tani,161744009,Past pregnancy history of miscarriage (situation),Düşük öyküsü
+tani,59621000,Essential hypertension (disorder),Esansiyel hipertansiyon
+tani,307731004,Injury of tendon of the rotator cuff of shoulder (disorder),Omuz rotator manşet tendon yaralanması
+tani,424393004,Reports of violence in the environment (finding),Çevrede şiddet bildirimi
+tani,127294003,Traumatic or nontraumatic brain injury (disorder),Travmatik veya travmatik olmayan beyin hasarı
+tani,224295006,Only received primary school education (finding),Yalnızca ilkokul eğitimi almış
+tani,18718003,Gingival disease (disorder),Diş eti hastalığı
+tani,196416002,Impacted molars (disorder),Gömülü azı dişi
+tani,6525002,Dependent drug abuse (disorder),Madde bağımlılığı
+tani,278602001,Loose dental filling (finding),Diş dolgusu gevşek
+tani,1149222004,Overdose (disorder),Doz aşımı
+tani,312608009,Laceration - injury (disorder),Kesi (laserasyon)
+tani,284551006,Laceration of foot (disorder),Ayakta kesi
+tani,79586000,Tubal pregnancy (disorder),Tubal (dış) gebelik
+tani,428251008,History of appendectomy (situation),Apendektomi öyküsü
+tani,37320007,Loss of teeth (disorder),Diş kaybı
+tani,10939881000119105,Unhealthy alcohol drinking behavior (finding),Sağlıksız alkol kullanımı
+tani,90460009,Injury of neck (disorder),Boyun yaralanması
+tani,39848009,Whiplash injury to neck (disorder),Boyunda kamçı yaralanması
+tani,427898007,Infection of tooth (disorder),Diş enfeksiyonu
+tani,384709000,Sprain (morphologic abnormality),Burkulma
+tani,44465007,Sprain of ankle (disorder),Ayak bileği burkulması
+tani,65363002,Otitis media (disorder),Orta kulak iltihabı (otitis media)
+tani,840544004,Suspected disease caused by Severe acute respiratory coronavirus 2 (situation),COVID-19 şüphesi
+tani,49727002,Cough (finding),Öksürük
+tani,248595008,Sputum finding (finding),Balgam
+tani,84229001,Fatigue (finding),Halsizlik/yorgunluk
+tani,386661006,Fever (finding),Ateş
+tani,36955009,Loss of taste (finding),Tat alma kaybı
+tani,840539006,Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),COVID-19
+tani,160968000,Risk activity involvement (finding),Riskli davranış
+tani,473461003,Educated to high school level (finding),Lise mezunu
+tani,267020005,History of tubal ligation (situation),Tüp ligasyonu öyküsü
+tani,83664006,Idiopathic atrophic hypothyroidism (disorder),İdiyopatik atrofik hipotiroidi
+tani,239872002,Osteoarthritis of hip (disorder),Kalça osteoartriti
+tani,55822004,Hyperlipidemia (disorder),Hiperlipidemi
+tani,40055000,Chronic sinusitis (disorder),Kronik sinüzit
+tani,414545008,Ischemic heart disease (disorder),İskemik kalp hastalığı
+tani,274531002,Abnormal findings diagnostic imaging heart+coronary circulat (finding),Kalp ve koroner görüntülemede anormal bulgu
+tani,109570002,Primary dental caries (disorder),Birincil diş çürüğü
+tani,87433001,Pulmonary emphysema (disorder),Akciğer amfizemi
+tani,127013003,Disorder of kidney due to diabetes mellitus (disorder),Diyabete bağlı böbrek hastalığı
+tani,431855005,Chronic kidney disease stage 1 (disorder),Kronik böbrek hastalığı evre 1
+tani,201834006,Localized  primary osteoarthritis of the hand (disorder),"El osteoartriti (lokalize, primer)"
+tani,48333001,Burn injury (morphologic abnormality),Yanık
+tani,403190006,Epidermal burn of skin (disorder),Epidermal cilt yanığı
+tani,43724002,Chill (finding),Üşüme/titreme
+tani,307426000,Acute infective cystitis (disorder),Akut enfektif sistit
+tani,203646004,Adolescent idiopathic scoliosis (disorder),Adölesan idiyopatik skolyoz
+tani,75498004,Acute bacterial sinusitis (disorder),Akut bakteriyel sinüzit
+tani,278588009,Fractured dental filling (finding),Diş dolgusu kırık
+tani,85116003,Miscarriage in second trimester (disorder),İkinci trimesterde düşük
+tani,267253006,Fetus with chromosomal abnormality (disorder),Kromozom anomalili fetüs
+tani,254837009,Malignant neoplasm of breast (disorder),Meme kanseri
+tani,192127007,Child attention deficit disorder (disorder),Çocukluk çağı dikkat eksikliği bozukluğu
+tani,267102003,Sore throat (finding),Boğaz ağrısı
+tani,267060006,Diarrhea symptom (finding),İshal
+tani,125605004,Fracture of bone (disorder),Kemik kırığı
+tani,33737001,Fracture of rib (disorder),Kaburga kırığı
+tani,65966004,Fracture of forearm (disorder),Ön kol kırığı
+tani,237602007,Metabolic syndrome X (disorder),Metabolik sendrom
+tani,399211009,History of myocardial infarction (situation),Miyokard enfarktüsü öyküsü
+tani,44054006,Diabetes mellitus type 2 (disorder),Tip 2 diyabet
+tani,80394007,Hyperglycemia (disorder),Hiperglisemi
+tani,302870006,Hypertriglyceridemia (disorder),Hipertrigliseridemi
+tani,399261000,History of coronary artery bypass grafting (situation),Koroner arter baypas ameliyatı öyküsü
+tani,90781000119102,Microalbuminuria due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı mikroalbüminüri
+tani,431856006,Chronic kidney disease stage 2 (disorder),Kronik böbrek hastalığı evre 2
+tani,68496003,Polyp of colon (disorder),Kolon polipi
+tani,1551000119108,Nonproliferative diabetic retinopathy due to type II diabetes mellitus,Tip 2 diyabete bağlı nonproliferatif retinopati
+tani,91302008,Sepsis (disorder),Sepsis
+tani,64859006,Osteoporosis (disorder),Osteoporoz
+tani,443165006,Osteoporotic fracture of bone (disorder),Osteoporotik kemik kırığı
+tani,105531004,Housing unsatisfactory (finding),Yetersiz barınma koşulları
+tani,361055000,Misuses drugs (finding),Madde kötüye kullanımı
+tani,1255252008,Resorption of alveolar process due to dental trauma (disorder),Diş travmasına bağlı alveol kemiği rezorpsiyonu
+tani,58150001,Fracture of clavicle (disorder),Köprücük kemiği kırığı
+tani,22298006,Myocardial infarction (disorder),Miyokard enfarktüsü
+tani,401303003,Acute ST segment elevation myocardial infarction (disorder),Akut ST yükselmeli miyokard enfarktüsü (STEMI)
+tani,239873007,Osteoarthritis of knee (disorder),Diz osteoartriti
+tani,16114001,Fracture of ankle (disorder),Ayak bileği kırığı
+tani,26929004,Alzheimer's disease (disorder),Alzheimer hastalığı
+tani,39898005,Sleep disorder (disorder),Uyku bozukluğu
+tani,78275009,Obstructive sleep apnea syndrome (disorder),Obstrüktif uyku apnesi sendromu
+tani,267036007,Dyspnea (finding),Nefes darlığı
+tani,56018004,Wheezing (finding),Hışıltılı solunum
+tani,233604007,Pneumonia (disorder),Pnömoni
+tani,389087006,Hypoxemia (disorder),Hipoksemi
+tani,271825005,Respiratory distress (finding),Solunum sıkıntısı
+tani,770349000,Sepsis caused by virus (disorder),Viral sepsis
+tani,271737000,Anemia (disorder),Anemi
+tani,706870000,Acute pulmonary embolism (disorder),Akut pulmoner emboli
+tani,401314000,Acute non-ST segment elevation myocardial infarction (disorder),Akut ST yükselmesiz miyokard enfarktüsü (NSTEMI)
+tani,370247008,Facial laceration (disorder),Yüzde kesi
+tani,73430006,Sleep apnea (disorder),Uyku apnesi
+tani,49436004,Atrial fibrillation (disorder),Atriyal fibrilasyon
+tani,284549007,Laceration of hand (disorder),Elde kesi
+tani,1187604002,Serving in military service (finding),Askerlik hizmetinde
+tani,446654005,Refugee (person),Mülteci
+tani,422587007,Nausea (finding),Bulantı
+tani,249497008,Vomiting symptom (finding),Kusma
+tani,230690007,Cerebrovascular accident (disorder),İnme (serebrovasküler olay)
+tani,48724000,Mitral valve regurgitation (disorder),Mitral kapak yetmezliği
+tani,88805009,Chronic congestive heart failure (disorder),Kronik konjestif kalp yetmezliği
+tani,183996000,Sterilization requested (situation),Sterilizasyon talebi
+tani,70704007,Sprain of wrist (disorder),El bileği burkulması
+tani,203082005,Fibromyalgia (disorder),Fibromiyalji
+tani,446096008,Perennial allergic rhinitis (disorder),Perennial alerjik rinit
+tani,233678006,Childhood asthma (disorder),Çocukluk çağı astımı
+tani,45816000,Pyelonephritis (disorder),Piyelonefrit
+tani,195967001,Asthma (disorder),Astım
+tani,69896004,Rheumatoid arthritis (disorder),Romatoid artrit
+tani,283385000,Laceration of thigh (disorder),Uylukta kesi
+tani,110030002,Concussion injury of brain (disorder),Beyin sarsıntısı
+tani,62106007,Concussion with no loss of consciousness (disorder),Bilinç kaybı olmayan beyin sarsıntısı
+tani,36971009,Sinusitis (disorder),Sinüzit
+tani,128613002,Seizure disorder (disorder),Nöbet bozukluğu
+tani,1290882004,History of seizure (situation),Nöbet öyküsü
+tani,241929008,Acute allergic reaction (disorder),Akut alerjik reaksiyon
+tani,444448004,Injury of medial collateral ligament of knee (disorder),Diz iç yan bağ yaralanması
+tani,32911000,Homeless (finding),Evsiz
+tani,262521009,Traumatic injury of spinal cord and/or vertebral column (disorder),Omurilik ve/veya omurga travmatik yaralanması
+tani,15724005,Fracture of vertebral column without spinal cord injury (disorder),Omurilik yaralanması olmayan omurga kırığı
+tani,40275004,Contact dermatitis (disorder),Kontakt dermatit
+tani,283371005,Laceration of forearm (disorder),Ön kolda kesi
+tani,283545005,Gunshot wound (disorder),Ateşli silah yaralanması
+tani,262574004,Bullet wound (disorder),Kurşun yarası
+tani,698754002,Chronic paralysis due to lesion of spinal cord (disorder),Omurilik lezyonuna bağlı kronik felç
+tani,368581000119106,Neuropathy due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı nöropati
+tani,157141000119108,Proteinuria due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı proteinüri
+tani,433144002,Chronic kidney disease stage 3 (disorder),Kronik böbrek hastalığı evre 3
+tani,61804006,Alveolitis of jaw (disorder),Çene alveoliti
+tani,24079001,Atopic dermatitis (disorder),Atopik dermatit
+tani,263102004,Fracture subluxation of wrist (disorder),El bileğinde kırıklı subluksasyon
+tani,232353008,Perennial allergic rhinitis with seasonal variation (disorder),Mevsimsel değişim gösteren perennial alerjik rinit
+tani,408512008,Body mass index 40+ - severely obese (finding),Morbid obezite (BMI ≥ 40)
+tani,74400008,Appendicitis (disorder),Apandisit
+tani,367498001,Seasonal allergic rhinitis (disorder),Mevsimsel alerjik rinit
+tani,60234000,Aortic valve regurgitation (disorder),Aort kapak yetmezliği
+tani,1231000119100,History of aortic valve replacement (situation),Aort kapak replasmanı öyküsü
+tani,67782005,Acute respiratory distress syndrome (disorder),Akut solunum sıkıntısı sendromu (ARDS)
+tani,713197008,Recurrent rectal polyp (disorder),Tekrarlayan rektum polipi
+tani,609496007,Complication occurring during pregnancy (disorder),Gebelik sırasında gelişen komplikasyon
+tani,359817006,Closed fracture of hip (disorder),Kapalı kalça kırığı
+tani,93143009,Leukemia  disease (disorder),Lösemi
+tani,108631000119101,History of autologous bone marrow transplant (situation),Otolog kemik iliği nakli öyküsü
+tani,315268008,Suspected prostate cancer (situation),Prostat kanseri şüphesi
+tani,162573006,Suspected lung cancer (situation),Akciğer kanseri şüphesi
+tani,254637007,Non-small cell lung cancer (disorder),Küçük hücreli dışı akciğer kanseri
+tani,424132000,Non-small cell carcinoma of lung  TNM stage 1 (disorder),"Küçük hücreli dışı akciğer kanseri, TNM evre 1"
+tani,312157006,Infectious mediastinitis (disorder),Enfeksiyöz mediastinit
+tani,35999006,Blighted ovum (disorder),Boş gebelik (anembriyonik)
+tani,95417003,Primary fibromyalgia syndrome (disorder),Primer fibromiyalji sendromu
+tani,62564004,Concussion with loss of consciousness (disorder),Bilinç kaybıyla birlikte beyin sarsıntısı
+tani,97331000119101,Macular edema and retinopathy due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı retinopati ve makula ödemi
+tani,109838007,Overlapping malignant neoplasm of colon (disorder),Kolonda örtüşen malign neoplazm
+tani,60573004,Aortic valve stenosis (disorder),Aort kapak darlığı
+tani,126906006,Neoplasm of prostate (disorder),Prostat neoplazmı
+tani,92691004,Carcinoma in situ of prostate (disorder),Prostatta karsinoma in situ
+tani,46752004,Torus palatinus (disorder),Torus palatinus
+tani,5602001,Opioid abuse,Opioid kötüye kullanımı
+tani,84757009,Epilepsy (disorder),Epilepsi
+tani,56786000,Pulmonic valve stenosis (disorder),Pulmoner kapak darlığı
+tani,68235000,Nasal congestion (finding),Burun tıkanıklığı
+tani,25064002,Headache (finding),Baş ağrısı
+tani,185086009,Chronic obstructive bronchitis (disorder),Kronik obstrüktif bronşit
+tani,93761005,Primary malignant neoplasm of colon (disorder),Primer kolon kanseri
+tani,4557003,Preinfarction syndrome (disorder),Preenfarktüs sendromu (kararsız anjina)
+tani,65275009,Acute cholecystitis (disorder),Akut kolesistit
+tani,235919008,Gallbladder calculus (disorder),Safra kesesi taşı
+tani,68962001,Muscle pain (finding),Kas ağrısı
+tani,57676002,Joint pain,Eklem ağrısı
+tani,76571007,Septic shock (disorder),Septik şok
+tani,403191005,Partial thickness burn (disorder),Kısmi kalınlıkta yanık
+tani,230265002,Familial Alzheimer's disease of early onset (disorder),Erken başlangıçlı ailesel Alzheimer hastalığı
+tani,427419006,Transformed migraine (disorder),Transforme migren
+tani,363406005,Malignant neoplasm of colon (disorder),Kolon kanseri
+tani,65710008,Acute respiratory failure (disorder),Akut solunum yetmezliği
+tani,47505003,Posttraumatic stress disorder (disorder),Travma sonrası stres bozukluğu
+tani,87628006,Bacterial infectious disease (disorder),Bakteriyel enfeksiyon
+tani,7200002,Alcoholism (disorder),Alkol bağımlılığı
+tani,90560007,Gout,Gut
+tani,153351000119102,History of peripheral stem cell transplant (situation),Periferik kök hücre nakli öyküsü
+tani,91434003,Pulmonic valve regurgitation (disorder),Pulmoner kapak yetmezliği
+tani,1501000119109,Proliferative diabetic retinopathy due to type II diabetes mellitus,Tip 2 diyabete bağlı proliferatif retinopati
+tani,161622006,History of lower limb amputation (situation),Alt ekstremite ampütasyonu öyküsü
+tani,11625007,Torus mandibularis (disorder),Torus mandibularis
+tani,47693006,Rupture of appendix (disorder),Apendiks rüptürü
+tani,444470001,Injury of anterior cruciate ligament (disorder),Ön çapraz bağ yaralanması
+tani,370143000,Major depressive disorder (disorder),Majör depresif bozukluk
+tani,239720000,Tear of meniscus of knee (disorder),Diz menisküs yırtığı
+tani,403192003,Full thickness burn (disorder),Tam kalınlıkta yanık
+tani,81629009,Traumatic dislocation of temporomandibular joint (disorder),Temporomandibular eklemin travmatik çıkığı
+tani,449868002,Smokes tobacco daily (finding),Her gün sigara içiyor
+tani,429280009,History of amputation of foot (situation),Ayak ampütasyonu öyküsü
+tani,6072007,Bleeding from anus (disorder),Anal kanama
+tani,236077008,Protracted diarrhea (finding),Uzamış ishal
+tani,132281000119108,Acute deep venous thrombosis (disorder),Akut derin ven trombozu
+tani,414667000,Meningomyelocele (disorder),Meningomyelosel
+tani,373587001,Chiari malformation type II (disorder),Chiari malformasyonu tip II
+tani,302297009,Congenital deformity of foot (disorder),Doğumsal ayak deformitesi
+tani,298382003,Scoliosis deformity of spine (disorder),Skolyoz
+tani,230745008,Hydrocephalus (disorder),Hidrosefali
+tani,68566005,Urinary tract infectious disease (disorder),İdrar yolu enfeksiyonu
+tani,1163220007,Pressure injury stage II (disorder),Bası yarası evre II
+tani,698303004,Awaiting transplantation of bone marrow (situation),Kemik iliği nakli bekliyor
+tani,152621000119105,History of allotransplantation of bone marrow (situation),Allojenik kemik iliği nakli öyküsü
+tani,119481000119105,History of aortic valve repair (situation),Aort kapak onarımı öyküsü
+tani,79619009,Mitral valve stenosis (disorder),Mitral kapak darlığı
+tani,109989006,Multiple myeloma (disorder),Multipl miyelom
+tani,160701002,Social migrant (finding),Sosyal göçmen
+tani,27942005,Shock (disorder),Şok
+tani,263172003,Fracture of mandible (disorder),Alt çene (mandibula) kırığı
+tani,111287006,Tricuspid valve regurgitation (disorder),Triküspit kapak yetmezliği
+tani,37849005,Congenital uterine anomaly (disorder),Doğumsal uterus anomalisi
+tani,86406008,Human immunodeficiency virus infection (disorder),HIV enfeksiyonu
+tani,246677007,Passive conjunctival congestion (finding),Pasif konjonktiva konjesyonu
+tani,67787004,Tongue tie (disorder),Dil bağı
+tani,66857006,Hemoptysis (finding),Kan tükürme (hemoptizi)
+tani,128188000,Cerebral palsy (disorder),Serebral palsi
+tani,221360009,Spasticity (finding),Spastisite
+tani,110359009,Intellectual disability (disorder),Zihinsel yetersizlik
+tani,235595009,Gastroesophageal reflux disease (disorder),Gastroözofageal reflü hastalığı
+tani,1003755004,Allergy to Hevea brasiliensis latex protein (finding),Lateks alerjisi
+tani,161679004,History of artificial joint (situation),Yapay eklem öyküsü
+tani,398152000,Poor muscle tone (finding),Kas tonusu zayıf
+tani,53827007,Excessive salivation (disorder),Aşırı tükürük salgısı
+tani,62718007,Dribbling from mouth (finding),Ağızdan salya akması
+tani,47200007,High risk pregnancy (finding),Yüksek riskli gebelik
+tani,127295002,Traumatic brain injury (disorder),Travmatik beyin hasarı
+tani,60951000119105,Blindness due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı körlük
+tani,128302006,Chronic hepatitis C (disorder),Kronik hepatit C
+tani,91861009,Acute myeloid leukemia (disorder),Akut miyeloid lösemi
+tani,409089005,Febrile neutropenia (disorder),Febril nötropeni
+tani,5758002,Bacteremia (finding),Bakteriyemi
+tani,157265008,Dislocation of hip joint (disorder),Kalça çıkığı
+tani,1734006,Fracture of vertebral column with spinal cord injury (disorder),Omurilik yaralanması olan omurga kırığı
+tani,36923009,Major depression  single episode (disorder),"Majör depresyon, tek epizod"
+tani,84114007,Heart failure (disorder),Kalp yetmezliği
+tani,15802004,Dystonia (disorder),Distoni
+tani,288959006,Unable to swallow saliva (finding),Tükürüğünü yutamama
+tani,428915008,Toxoplasma gondii antibody detected (finding),Toxoplasma gondii antikoru saptandı
+tani,254632001,Small cell carcinoma of lung (disorder),Küçük hücreli akciğer kanseri
+tani,67811000119102,Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder),"Primer küçük hücreli akciğer kanseri, TNM evre 1"
+tani,22253000,Pain (finding),Ağrı
+tani,267064002,Retention of urine (disorder),İdrar retansiyonu
+tani,14760008,Constipation (finding),Kabızlık
+tani,94503003,Metastatic malignant neoplasm to prostate (disorder),Prostata metastaz
+tani,200936003,Lupus erythematosus (disorder),Lupus eritematozus
+tani,49915006,Tricuspid valve stenosis (disorder),Triküspit kapak darlığı
+tani,94260004,Metastatic malignant neoplasm to colon (disorder),Kolona metastaz
+tani,76916001,Spina bifida occulta (disorder),Spina bifida okülta
+tani,86849004,Suicidal poisoning (disorder),Kasıtlı zehirlenme (intihar girişimi)
+tani,40095003,Injury of kidney (disorder),Böbrek yaralanması
+ilac,856987,Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet,Parasetamol 300 mg + hidrokodon bitartarat 5 mg tablet
+ilac,1049625,Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet],Parasetamol 325 mg + oksikodon hidroklorür 10 mg tablet [Percocet]
+ilac,206905,Ibuprofen 400 MG Oral Tablet [Ibu],İbuprofen 400 mg tablet [Ibu]
+ilac,209387,Acetaminophen 325 MG Oral Tablet [Tylenol],Parasetamol 325 mg tablet [Tylenol]
+ilac,835603,tramadol hydrochloride 50 MG Oral Tablet,Tramadol hidroklorür 50 mg tablet
+ilac,1535362,sodium fluoride 0.0272 MG/MG Oral Gel,"Sodyum florür 0,0272 mg/mg ağız jeli"
+ilac,313782,Acetaminophen 325 MG Oral Tablet,Parasetamol 325 mg tablet
+ilac,310965,Ibuprofen 200 MG Oral Tablet,İbuprofen 200 mg tablet
+ilac,857005,Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet,"Parasetamol 325 mg + hidrokodon bitartarat 7,5 mg tablet"
+ilac,834102,Penicillin V Potassium 500 MG Oral Tablet,Penisilin V potasyum 500 mg tablet
+ilac,1605257,levonorgestrel 0.000813 MG/HR Intrauterine System [Liletta],"Levonorgestrel 0,000813 mg/saat rahim içi sistem [Liletta]"
+ilac,1049221,Acetaminophen 325 MG / Oxycodone Hydrochloride 5 MG Oral Tablet,Parasetamol 325 mg + oksikodon hidroklorür 5 mg tablet
+ilac,831533,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day],Doğum kontrol hapı (noretisteron) [Errin 28 Day]
+ilac,748962,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],Doğum kontrol hapı (noretisteron) [Camila 28 Day]
+ilac,1000126,1 ML medroxyprogesterone acetate 150 MG/ML Injection,Medroksiprogesteron asetat 150 mg/mL enjeksiyon (1 mL)
+ilac,751905,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day],Doğum kontrol hapı (etinil estradiol + norgestimat) [Trinessa 28 Day]
+ilac,748856,{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day],Doğum kontrol hapı (drospirenon + etinil estradiol) [Yaz 28 Day]
+ilac,308136,amLODIPine 2.5 MG Oral Tablet,"Amlodipin 2,5 mg tablet"
+ilac,1000126,1 ML medroxyPROGESTERone acetate 150 MG/ML Injection,Medroksiprogesteron asetat 150 mg/mL enjeksiyon (1 mL)
+ilac,748879,{21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day],Doğum kontrol hapı (etinil estradiol + levonorgestrel) [Levora 0.15/30 28 Day]
+ilac,849574,Naproxen sodium 220 MG Oral Tablet,Naproksen sodyum 220 mg tablet
+ilac,757594,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day],Doğum kontrol hapı (noretisteron) [Jolivette 28 Day]
+ilac,308192,Amoxicillin 500 MG Oral Tablet,Amoksisilin 500 mg tablet
+ilac,749762,{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique],Doğum kontrol hapı (etinil estradiol + levonorgestrel) [Seasonique]
+ilac,966222,Levothyroxine Sodium 0.075 MG Oral Tablet,"Levotiroksin sodyum 0,075 mg tablet"
+ilac,314231,Simvastatin 10 MG Oral Tablet,Simvastatin 10 mg tablet
+ilac,310798,Hydrochlorothiazide 25 MG Oral Tablet,Hidroklorotiyazid 25 mg tablet
+ilac,314076,lisinopril 10 MG Oral Tablet,Lisinopril 10 mg tablet
+ilac,309362,Clopidogrel 75 MG Oral Tablet,Klopidogrel 75 mg tablet
+ilac,312961,Simvastatin 20 MG Oral Tablet,Simvastatin 20 mg tablet
+ilac,705129,Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray,"Nitrogliserin 0,4 mg/doz ağız spreyi"
+ilac,866412,24 HR metoprolol succinate 100 MG Extended Release Oral Tablet,Metoprolol süksinat 100 mg uzatılmış salımlı tablet (24 saatlik)
+ilac,245314,albuterol 5 MG/ML Inhalation Solution,Salbutamol 5 mg/mL inhalasyon çözeltisi
+ilac,896209,60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler,"Flutikazon propiyonat 0,25 mg/doz + salmeterol 0,05 mg/doz kuru toz inhaler (60 doz)"
+ilac,562251,Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet,Amoksisilin 250 mg + klavulanat 125 mg tablet
+ilac,856987,Acetaminophen 300 MG / HYDROcodone Bitartrate 5 MG Oral Tablet,Parasetamol 300 mg + hidrokodon bitartarat 5 mg tablet
+ilac,310325,ferrous sulfate 325 MG Oral Tablet,Demir sülfat 325 mg tablet
+ilac,993770,Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet,Parasetamol 300 mg + kodein fosfat 15 mg tablet
+ilac,198335,sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet,Sülfametoksazol 800 mg + trimetoprim 160 mg tablet
+ilac,1534809,168 HR Ethinyl Estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System,"Etinil estradiol 0,00146 mg/saat + norelgestromin 0,00625 mg/saat transdermal bant (168 saatlik)"
+ilac,389221,Etonogestrel 68 MG Drug Implant,Etonogestrel 68 mg deri altı implant
+ilac,978950,{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [Natazia 28 Day],Doğum kontrol hapı (dienogest + estradiol valerat) [Natazia 28 Day]
+ilac,198240,Tamoxifen 10 MG Oral Tablet,Tamoksifen 10 mg tablet
+ilac,1367439,21 DAY ethinyl estradiol 0.000625 MG/HR / etonogestrel 0.005 MG/HR Vaginal System [NuvaRing],"Etinil estradiol 0,000625 mg/saat + etonogestrel 0,005 mg/saat vajinal halka (21 günlük) [NuvaRing]"
+ilac,313820,Acetaminophen 160 MG Chewable Tablet,Parasetamol 160 mg çiğneme tableti
+ilac,243670,aspirin 81 MG Oral Tablet,Aspirin 81 mg tablet
+ilac,617310,atorvastatin 20 MG Oral Tablet,Atorvastatin 20 mg tablet
+ilac,854916,bisoprolol fumarate 2.5 MG / hydrochlorothiazide 6.25 MG Oral Tablet,"Bisoprolol fumarat 2,5 mg + hidroklorotiyazid 6,25 mg tablet"
+ilac,855812,prasugrel 10 MG Oral Tablet,Prasugrel 10 mg tablet
+ilac,979492,losartan potassium 50 MG Oral Tablet,Losartan potasyum 50 mg tablet
+ilac,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,Metformin hidroklorür 500 mg uzatılmış salımlı tablet (24 saatlik)
+ilac,313521,tropicamide 5 MG/ML Ophthalmic Solution,Tropikamid 5 mg/mL göz damlası
+ilac,106892,insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin],İnsülin izofan (NPH) insan 70 ünite/mL + regüler insan insülini 30 ünite/mL enjeksiyonluk süspansiyon [Humulin]
+ilac,259255,atorvastatin 80 MG Oral Tablet,Atorvastatin 80 mg tablet
+ilac,866427,24 HR metoprolol succinate 25 MG Extended Release Oral Tablet,Metoprolol süksinat 25 mg uzatılmış salımlı tablet (24 saatlik)
+ilac,979480,losartan potassium 100 MG Oral Tablet,Losartan potasyum 100 mg tablet
+ilac,309309,ciprofloxacin 500 MG Oral Tablet,Siprofloksasin 500 mg tablet
+ilac,904419,Alendronic acid 10 MG Oral Tablet,Alendronik asit 10 mg tablet
+ilac,861467,Meperidine Hydrochloride 50 MG Oral Tablet,Meperidin hidroklorür 50 mg tablet
+ilac,1728805,2 ML morphine sulfate 1 MG/ML Injection,Morfin sülfat 1 mg/mL enjeksiyon (2 mL)
+ilac,198039,nitroglycerin 0.4 MG Sublingual Tablet,"Nitrogliserin 0,4 mg dil altı tablet"
+ilac,212033,aspirin 325 MG Oral Tablet,Aspirin 325 mg tablet
+ilac,1043400,Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,"Parasetamol 21,7 mg/mL + dekstrometorfan hidrobromür 1 mg/mL + doksilamin süksinat 0,417 mg/mL oral solüsyon"
+ilac,310436,Galantamine 4 MG Oral Tablet,Galantamin 4 mg tablet
+ilac,1599803,24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule,Donepezil hidroklorür 10 mg + memantin hidroklorür 28 mg uzatılmış salımlı kapsül (24 saatlik)
+ilac,617311,atorvastatin 40 MG Oral Tablet,Atorvastatin 40 mg tablet
+ilac,866516,metoprolol tartrate 50 MG Oral Tablet [Lopressor],Metoprolol tartarat 50 mg tablet [Lopressor]
+ilac,198440,Acetaminophen 500 MG Oral Tablet,Parasetamol 500 mg tablet
+ilac,2123111,NDA020503 200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler,"Salbutamol 0,09 mg/doz ölçülü doz inhaler (200 doz)"
+ilac,854235,0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe,"Enoksaparin sodyum 100 mg/mL kullanıma hazır enjektör (0,4 mL)"
+ilac,854252,1 ML Enoxaparin sodium 150 MG/ML Prefilled Syringe,Enoksaparin sodyum 150 mg/mL kullanıma hazır enjektör (1 mL)
+ilac,1361048,heparin sodium  porcine 100 UNT/ML Injectable Solution,Heparin sodyum 100 ünite/mL enjeksiyonluk çözelti
+ilac,314077,lisinopril 20 MG Oral Tablet,Lisinopril 20 mg tablet
+ilac,896762,labetalol hydrochloride 200 MG Oral Tablet,Labetalol hidroklorür 200 mg tablet
+ilac,904467,pravastatin sodium 20 MG Oral Tablet,Pravastatin sodyum 20 mg tablet
+ilac,197454,cephalexin 500 MG Oral Tablet,Sefaleksin 500 mg tablet
+ilac,1234995,Rocuronium bromide 10 MG/ML Injectable Solution,Roküronyum bromür 10 mg/mL enjeksiyonluk çözelti
+ilac,1659263,1 ML heparin sodium  porcine 5000 UNT/ML Injection,Heparin sodyum 5000 ünite/mL enjeksiyon (1 mL)
+ilac,1665060,cefazolin 2000 MG Injection,Sefazolin 2000 mg enjeksiyon
+ilac,1723208,10 ML Alfentanil 0.5 MG/ML Injection,"Alfentanil 0,5 mg/mL enjeksiyon (10 mL)"
+ilac,1740467,2 ML Ondansetron 2 MG/ML Injection,Ondansetron 2 mg/mL enjeksiyon (2 mL)
+ilac,1796676,25 ML protamine sulfate (USP) 10 MG/ML Injection,Protamin sülfat 10 mg/mL enjeksiyon (25 mL)
+ilac,1808217,100 ML Propofol 10 MG/ML Injection,Propofol 10 mg/mL enjeksiyon (100 mL)
+ilac,311700,Midazolam 1 MG/ML Injectable Solution,Midazolam 1 mg/mL enjeksiyonluk çözelti
+ilac,542347,isoflurane 999 MG/ML Inhalation Solution,İzofluran 999 mg/mL inhalasyon çözeltisi
+ilac,807283,levonorgestrel 0.000833 MG/HR Intrauterine System [Mirena],"Levonorgestrel 0,000833 mg/saat rahim içi sistem [Mirena]"
+ilac,197604,Digoxin 0.125 MG Oral Tablet,"Digoksin 0,125 mg tablet"
+ilac,855332,Warfarin Sodium 5 MG Oral Tablet,Varfarin sodyum 5 mg tablet
+ilac,897685,verapamil hydrochloride 80 MG Oral Tablet [Calan],Verapamil hidroklorür 80 mg tablet [Calan]
+ilac,1729584,remifentanil 2 MG Injection,Remifentanil 2 mg enjeksiyon
+ilac,1659131,piperacillin 2000 MG / tazobactam 250 MG Injection,Piperasilin 2000 mg + tazobaktam 250 mg enjeksiyon
+ilac,1807510,150 ML vancomycin 5 MG/ML Injection,Vankomisin 5 mg/mL enjeksiyon (150 mL)
+ilac,1804799,Alteplase 100 MG Injection,Alteplaz 100 mg enjeksiyon
+ilac,313988,Furosemide 40 MG Oral Tablet,Furosemid 40 mg tablet
+ilac,1719286,10 ML Furosemide 10 MG/ML Injection,Furosemid 10 mg/mL enjeksiyon (10 mL)
+ilac,1116635,ticagrelor 90 MG Oral Tablet,Tikagrelor 90 mg tablet
+ilac,311354,lisinopril 5 MG Oral Tablet,Lisinopril 5 mg tablet
+ilac,617312,atorvastatin 10 MG Oral Tablet,Atorvastatin 10 mg tablet
+ilac,1856546,levonorgestrel 0.000729 MG/HR Intrauterine System [Kyleena],"Levonorgestrel 0,000729 mg/saat rahim içi sistem [Kyleena]"
+ilac,1870230,NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector,"Epinefrin (adrenalin) 1 mg/mL oto-enjektör (0,3 mL)"
+ilac,997488,Fexofenadine hydrochloride 30 MG Oral Tablet,Feksofenadin hidroklorür 30 mg tablet
+ilac,859088,NDA020983 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler [Ventolin],"Salbutamol 0,09 mg/doz ölçülü doz inhaler (200 doz) [Ventolin]"
+ilac,895996,120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler [Flovent],"Flutikazon propiyonat 0,044 mg/doz ölçülü doz inhaler (120 doz) [Flovent]"
+ilac,309078,cefpodoxime 200 MG Oral Tablet,Sefpodoksim 200 mg tablet
+ilac,105585,Methotrexate 2.5 MG Oral Tablet,"Metotreksat 2,5 mg tablet"
+ilac,198014,Naproxen 500 MG Oral Tablet,Naproksen 500 mg tablet
+ilac,745752,NDA021457 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler [ProAir],"Salbutamol 0,09 mg/doz ölçülü doz inhaler (200 doz) [ProAir]"
+ilac,896001,120 ACTUAT fluticasone propionate 0.11 MG/ACTUAT Metered Dose Inhaler [Flovent],"Flutikazon propiyonat 0,11 mg/doz ölçülü doz inhaler (120 doz) [Flovent]"
+ilac,106258,Hydrocortisone 10 MG/ML Topical Cream,Hidrokortizon 10 mg/mL krem
+ilac,997501,Fexofenadine hydrochloride 60 MG Oral Tablet,Feksofenadin hidroklorür 60 mg tablet
+ilac,477045,Chlorpheniramine Maleate 2 MG/ML Oral Solution,Klorfeniramin maleat 2 mg/mL oral solüsyon
+ilac,665078,Loratadine 5 MG Chewable Tablet,Loratadin 5 mg çiğneme tableti
+ilac,351109,budesonide 0.25 MG/ML Inhalation Suspension,"Budesonid 0,25 mg/mL inhalasyon süspansiyonu"
+ilac,630208,albuterol 0.83 MG/ML Inhalation Solution,"Salbutamol 0,83 mg/mL inhalasyon çözeltisi"
+ilac,312617,predniSONE 5 MG Oral Tablet,Prednizon 5 mg tablet
+ilac,1049221,Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet,Parasetamol 325 mg + oksikodon hidroklorür 5 mg tablet
+ilac,617296,amoxicillin 500 MG / clavulanate 125 MG Oral Tablet,Amoksisilin 500 mg + klavulanat 125 mg tablet
+ilac,1049630,diphenhydrAMINE Hydrochloride 25 MG Oral Tablet,Difenhidramin hidroklorür 25 mg tablet
+ilac,854905,bisoprolol fumarate 5 MG Oral Tablet,Bisoprolol fumarat 5 mg tablet
+ilac,309097,Cefuroxime 250 MG Oral Tablet,Sefuroksim 250 mg tablet
+ilac,1735006,10 ML Fentanyl 0.05 MG/ML Injection,"Fentanil 0,05 mg/mL enjeksiyon (10 mL)"
+ilac,866436,24 HR metoprolol succinate 50 MG Extended Release Oral Tablet,Metoprolol süksinat 50 mg uzatılmış salımlı tablet (24 saatlik)
+ilac,241834,cycloSPORINE  modified 100 MG Oral Capsule,Siklosporin (modifiye) 100 mg kapsül
+ilac,1860491,12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule,Hidrokodon bitartarat 10 mg uzatılmış salımlı kapsül (12 saatlik)
+ilac,245134,72 HR Fentanyl 0.025 MG/HR Transdermal System,"Fentanil 0,025 mg/saat transdermal bant (72 saatlik)"
+ilac,197511,ciprofloxacin 250 MG Oral Tablet,Siprofloksasin 250 mg tablet
+ilac,2001499,Vitamin B12 5 MG/ML Injectable Solution,B12 vitamini 5 mg/mL enjeksiyonluk çözelti
+ilac,349094,budesonide 0.125 MG/ML Inhalation Suspension,"Budesonid 0,125 mg/mL inhalasyon süspansiyonu"
+ilac,1648755,nitrofurantoin  macrocrystals 25 MG / nitrofurantoin  monohydrate 75 MG Oral Capsule,Nitrofurantoin makrokristal 25 mg + nitrofurantoin monohidrat 75 mg kapsül
+ilac,351136,albuterol 0.417 MG/ML Inhalation Solution,"Salbutamol 0,417 mg/mL inhalasyon çözeltisi"
+ilac,200243,sevoflurane 1000 MG/ML Inhalation Solution,Sevofluran 1000 mg/mL inhalasyon çözeltisi
+ilac,311034,insulin  regular  human 100 UNT/ML Injectable Solution,Regüler insan insülini 100 ünite/mL enjeksiyonluk çözelti
+ilac,1649987,doxycycline hyclate 100 MG,Doksisiklin hiklat 100 mg
+ilac,197378,Astemizole 10 MG Oral Tablet,Astemizol 10 mg tablet
+ilac,198211,simvastatin 40 MG Oral Tablet,Simvastatin 40 mg tablet
+ilac,349201,valsartan 160 MG Oral Tablet,Valsartan 160 mg tablet
+ilac,2563431,aspirin 81 MG Oral Capsule [Vazalore],Aspirin 81 mg kapsül [Vazalore]
+ilac,197381,atenolol 50 MG Oral Tablet,Atenolol 50 mg tablet
+ilac,1245441,ezetimibe 10 MG / simvastatin 40 MG Oral Tablet [Vytorin],Ezetimib 10 mg + simvastatin 40 mg tablet [Vytorin]
+ilac,197887,hydrochlorothiazide 25 MG / lisinopril 20 MG Oral Tablet,Hidroklorotiyazid 25 mg + lisinopril 20 mg tablet
+ilac,749196,clopidogrel 300 MG Oral Tablet,Klopidogrel 300 mg tablet
+ilac,866924,metoprolol tartrate 25 MG Oral Tablet,Metoprolol tartarat 25 mg tablet
+ilac,242969,4 ML norepinephrine 1 MG/ML Injection,Norepinefrin (noradrenalin) 1 mg/mL enjeksiyon (4 mL)
+ilac,200031,carvedilol 6.25 MG Oral Tablet,"Karvedilol 6,25 mg tablet"
+ilac,200349,100 ML eptifibatide 0.75 MG/ML Injection,"Eptifibatid 0,75 mg/mL enjeksiyon (100 mL)"
+ilac,904475,pravastatin sodium 40 MG Oral Tablet,Pravastatin sodyum 40 mg tablet
+ilac,834061,Penicillin V Potassium 250 MG Oral Tablet,Penisilin V potasyum 250 mg tablet
+ilac,855332,warfarin sodium 5 MG Oral Tablet,Varfarin sodyum 5 mg tablet
+ilac,979485,losartan potassium 25 MG Oral Tablet,Losartan potasyum 25 mg tablet
+ilac,1736854,Cisplatin 50 MG Injection,Sisplatin 50 mg enjeksiyon
+ilac,583214,PACLitaxel 100 MG Injection,Paklitaksel 100 mg enjeksiyon
+ilac,616830,budesonide 0.125 MG/ML Inhalation Suspension [Pulmicort],"Budesonid 0,125 mg/mL inhalasyon süspansiyonu [Pulmicort]"
+ilac,1361226,heparin sodium  porcine 1000 UNT/ML Injectable Solution,Heparin sodyum 1000 ünite/mL enjeksiyonluk çözelti
+ilac,261962,ramipril 10 MG Oral Capsule,Ramipril 10 mg kapsül
+ilac,617320,atorvastatin 40 MG Oral Tablet [Lipitor],Atorvastatin 40 mg tablet [Lipitor]
+ilac,562508,amoxicillin 875 MG / clavulanate 125 MG Oral Tablet,Amoksisilin 875 mg + klavulanat 125 mg tablet
+ilac,1648756,nitrofurantoin  macrocrystals 25 MG / nitrofurantoin  monohydrate 75 MG [Macrobid],Nitrofurantoin makrokristal 25 mg + nitrofurantoin monohidrat 75 mg [Macrobid]
+ilac,311372,Loratadine 10 MG Oral Tablet,Loratadin 10 mg tablet
+ilac,212446,azithromycin 250 MG Oral Tablet [Zithromax],Azitromisin 250 mg tablet [Zithromax]
+ilac,483438,pregabalin 100 MG Oral Capsule,Pregabalin 100 mg kapsül
+ilac,197885,hydrochlorothiazide 12.5 MG / lisinopril 10 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + lisinopril 10 mg tablet"
+ilac,866438,24 HR metoprolol succinate 50 MG Extended Release Oral Tablet [Toprol],Metoprolol süksinat 50 mg uzatılmış salımlı tablet (24 saatlik) [Toprol]
+ilac,1191013,proparacaine hydrochloride 5 MG/ML Ophthalmic Solution,Proparakain hidroklorür 5 mg/mL göz damlası
+ilac,1657066,4 ML bevacizumab 25 MG/ML Injection,Bevasizumab 25 mg/mL enjeksiyon (4 mL)
+ilac,1790099,10 ML Doxorubicin Hydrochloride 2 MG/ML Injection,Doksorubisin hidroklorür 2 mg/mL enjeksiyon (10 mL)
+ilac,583214,Paclitaxel 100 MG Injection,Paklitaksel 100 mg enjeksiyon
+ilac,1946840,abemaciclib 100 MG Oral Tablet [Verzenio],Abemasiklib 100 mg tablet [Verzenio]
+ilac,859424,rosuvastatin calcium 5 MG Oral Tablet,Rosuvastatin kalsiyum 5 mg tablet
+ilac,866514,metoprolol tartrate 50 MG Oral Tablet,Metoprolol tartarat 50 mg tablet
+ilac,197380,atenolol 25 MG Oral Tablet,Atenolol 25 mg tablet
+ilac,1997015,50 ML bivalirudin 5 MG/ML Injection,Bivalirudin 5 mg/mL enjeksiyon (50 mL)
+ilac,562366,desflurane 1000 MG/ML Inhalation Solution,Desfluran 1000 mg/mL inhalasyon çözeltisi
+ilac,1049504,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin],Oksikodon hidroklorür 10 mg kötüye kullanıma dirençli uzatılmış salımlı tablet (12 saatlik) [Oxycontin]
+ilac,1737466,100 ML tirofiban 0.05 MG/ML Injection,"Tirofiban 0,05 mg/mL enjeksiyon (100 mL)"
+ilac,198405,Ibuprofen 100 MG Oral Tablet,İbuprofen 100 mg tablet
+ilac,1659149,Piperacillin 4000 MG / tazobactam 500 MG Injection,Piperasilin 4000 mg + tazobaktam 500 mg enjeksiyon
+ilac,1732136,1 ML Morphine Sulfate 5 MG/ML Injection,Morfin sülfat 5 mg/mL enjeksiyon (1 mL)
+ilac,313002,Sodium Chloride 9 MG/ML Injectable Solution,Sodyum klorür 9 mg/mL enjeksiyonluk çözelti
+ilac,1809104,5 ML SUFentanil 0.05 MG/ML Injection,"Sufentanil 0,05 mg/mL enjeksiyon (5 mL)"
+ilac,312961,simvastatin 20 MG Oral Tablet,Simvastatin 20 mg tablet
+ilac,860518,24 HR carvedilol phosphate 20 MG Extended Release Oral Capsule [Coreg],Karvedilol fosfat 20 mg uzatılmış salımlı kapsül (24 saatlik) [Coreg]
+ilac,351266,buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet,"Buprenorfin 2 mg + nalokson 0,5 mg dil altı tablet"
+ilac,308182,Amoxicillin 250 MG Oral Capsule,Amoksisilin 250 mg kapsül
+ilac,833135,Milnacipran hydrochloride 100 MG Oral Tablet,Milnasipran hidroklorür 100 mg tablet
+ilac,808917,fosfomycin 3000 MG Granules for Oral Solution,Fosfomisin 3000 mg oral solüsyon için granül
+ilac,1804799,alteplase 100 MG Injection,Alteplaz 100 mg enjeksiyon
+ilac,859749,rosuvastatin calcium 10 MG Oral Tablet [Crestor],Rosuvastatin kalsiyum 10 mg tablet [Crestor]
+ilac,1736776,10 ML oxaliplatin 5 MG/ML Injection,Oksaliplatin 5 mg/mL enjeksiyon (10 mL)
+ilac,1803932,Leucovorin 100 MG Injection,Lökovorin 100 mg enjeksiyon
+ilac,312938,Sertraline 100 MG Oral Tablet,Sertralin 100 mg tablet
+ilac,856980,acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet,Parasetamol 300 mg + hidrokodon bitartarat 10 mg tablet
+ilac,1659149,piperacillin 4000 MG / tazobactam 500 MG Injection,Piperasilin 4000 mg + tazobaktam 500 mg enjeksiyon
+ilac,1807513,vancomycin 1000 MG Injection,Vankomisin 1000 mg enjeksiyon
+ilac,197319,Allopurinol 100 MG Oral Tablet,Allopurinol 100 mg tablet
+ilac,197379,atenolol 100 MG Oral Tablet,Atenolol 100 mg tablet
+ilac,979471,hydrochlorothiazide 25 MG / losartan potassium 100 MG Oral Tablet,Hidroklorotiyazid 25 mg + losartan potasyum 100 mg tablet
+ilac,197541,Colchicine 0.6 MG Oral Tablet,"Kolşisin 0,6 mg tablet"
+ilac,1873983,ribociclib 200 MG Oral Tablet,Ribosiklib 200 mg tablet
+ilac,1860154,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 15 MG Extended Release Oral Tablet,Oksikodon hidroklorür 15 mg kötüye kullanıma dirençli uzatılmış salımlı tablet (12 saatlik)
+ilac,197904,lovastatin 20 MG Oral Tablet,Lovastatin 20 mg tablet
+ilac,1665021,ceftriaxone 1000 MG Injection,Seftriakson 1000 mg enjeksiyon
+ilac,197884,lisinopril 40 MG Oral Tablet,Lisinopril 40 mg tablet
+ilac,1091392,Methylphenidate Hydrochloride 20 MG Oral Tablet,Metilfenidat hidroklorür 20 mg tablet
+ilac,141962,Azithromycin 250 MG Oral Capsule,Azitromisin 250 mg kapsül
+ilac,200285,hydrochlorothiazide 12.5 MG / valsartan 160 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + valsartan 160 mg tablet"
+ilac,866419,24 HR metoprolol succinate 200 MG Extended Release Oral Tablet,Metoprolol süksinat 200 mg uzatılmış salımlı tablet (24 saatlik)
+ilac,200033,carvedilol 25 MG Oral Tablet,Karvedilol 25 mg tablet
+ilac,197591,Diazepam 5 MG Oral Tablet,Diazepam 5 mg tablet
+ilac,310385,FLUoxetine 20 MG Oral Capsule,Fluoksetin 20 mg kapsül
+ilac,1601380,palbociclib 100 MG Oral Capsule,Palbosiklib 100 mg kapsül
+ilac,351137,albuterol 0.21 MG/ML Inhalation Solution,"Salbutamol 0,21 mg/mL inhalasyon çözeltisi"
+ilac,596926,duloxetine 20 MG Delayed Release Oral Capsule,Duloksetin 20 mg gecikmeli salımlı kapsül
+ilac,308971,carbamazepine 20 MG/ML Oral Suspension [Tegretol],Karbamazepin 20 mg/mL oral süspansiyon [Tegretol]
+ilac,198031,24 HR nicotine 0.292 MG/HR Transdermal System,"Nikotin 0,292 mg/saat transdermal bant (24 saatlik)"
+ilac,311353,lisinopril 2.5 MG Oral Tablet,"Lisinopril 2,5 mg tablet"
+ilac,314231,simvastatin 10 MG Oral Tablet,Simvastatin 10 mg tablet
+ilac,858810,enalapril maleate 20 MG Oral Tablet,Enalapril maleat 20 mg tablet
+ilac,314203,quinapril 40 MG Oral Tablet,Kinapril 40 mg tablet
+ilac,859747,rosuvastatin calcium 10 MG Oral Tablet,Rosuvastatin kalsiyum 10 mg tablet
+ilac,349200,valsartan 320 MG Oral Tablet,Valsartan 320 mg tablet
+ilac,608139,atomoxetine 100 MG Oral Capsule,Atomoksetin 100 mg kapsül
+ilac,245314,Albuterol 5 MG/ML Inhalation Solution,Salbutamol 5 mg/mL inhalasyon çözeltisi
+ilac,141918,Terfenadine 60 MG Oral Tablet,Terfenadin 60 mg tablet
+ilac,898356,amlodipine 5 MG / benazepril hydrochloride 20 MG Oral Capsule,Amlodipin 5 mg + benazepril hidroklorür 20 mg kapsül
+ilac,204892,clonazePAM 0.25 MG Oral Tablet,"Klonazepam 0,25 mg tablet"
+ilac,856457,propranolol hydrochloride 20 MG Oral Tablet,Propranolol hidroklorür 20 mg tablet
+ilac,2284960,remdesivir 100 MG Injection,Remdesivir 100 mg enjeksiyon
+ilac,999970,amlodipine / hydrochlorothiazide / olmesartan Oral Tablet [Tribenzor],Amlodipin + hidroklorotiyazid + olmesartan tablet [Tribenzor]
+ilac,751616,nebivolol 10 MG Oral Tablet [Bystolic],Nebivolol 10 mg tablet [Bystolic]
+ilac,2119714,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab-oysk 120 MG/ML Injection,Hiyalüronidaz-oysk 2000 ünite/mL + trastuzumab-oysk 120 mg/mL enjeksiyon (5 mL)
+ilac,1860480,1 ML DOCEtaxel 20 MG/ML Injection,Dosetaksel 20 mg/mL enjeksiyon (1 mL)
+ilac,752899,0.25 ML Leuprolide Acetate 30 MG/ML Prefilled Syringe,"Löprolid asetat 30 mg/mL kullanıma hazır enjektör (0,25 mL)"
+ilac,198188,ramipril 2.5 MG Oral Capsule,"Ramipril 2,5 mg kapsül"
+ilac,200032,carvedilol 12.5 MG Oral Tablet,"Karvedilol 12,5 mg tablet"
+ilac,617314,atorvastatin 10 MG Oral Tablet [Lipitor],Atorvastatin 10 mg tablet [Lipitor]
+ilac,898350,amlodipine 2.5 MG / benazepril hydrochloride 10 MG Oral Capsule,"Amlodipin 2,5 mg + benazepril hidroklorür 10 mg kapsül"
+ilac,309845,Diazepam 5 MG/ML Injectable Solution,Diazepam 5 mg/mL enjeksiyonluk çözelti
+ilac,897122,3 ML liraglutide 6 MG/ML Pen Injector,Liraglutid 6 mg/mL enjeksiyon kalemi (3 mL)
+ilac,856519,propranolol hydrochloride 40 MG Oral Tablet,Propranolol hidroklorür 40 mg tablet
+ilac,858817,enalapril maleate 10 MG Oral Tablet,Enalapril maleat 10 mg tablet
+ilac,727762,5 ML fulvestrant 50 MG/ML Prefilled Syringe,Fulvestrant 50 mg/mL kullanıma hazır enjektör (5 mL)
+ilac,198189,ramipril 5 MG Oral Capsule,Ramipril 5 mg kapsül
+ilac,859751,rosuvastatin calcium 20 MG Oral Tablet,Rosuvastatin kalsiyum 20 mg tablet
+ilac,200096,irbesartan 300 MG Oral Tablet,İrbesartan 300 mg tablet
+ilac,904458,pravastatin sodium 10 MG Oral Tablet,Pravastatin sodyum 10 mg tablet
+ilac,200094,irbesartan 75 MG Oral Tablet,İrbesartan 75 mg tablet
+ilac,197886,hydrochlorothiazide 12.5 MG / lisinopril 20 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + lisinopril 20 mg tablet"
+ilac,896758,labetalol hydrochloride 100 MG Oral Tablet,Labetalol hidroklorür 100 mg tablet
+ilac,858804,enalapril maleate 2.5 MG Oral Tablet,"Enalapril maleat 2,5 mg tablet"
+ilac,751623,nebivolol 5 MG Oral Tablet [Bystolic],Nebivolol 5 mg tablet [Bystolic]
+ilac,1014676,cetirizine hydrochloride 5 MG Oral Tablet,Setirizin hidroklorür 5 mg tablet
+ilac,856535,24 HR propranolol hydrochloride 60 MG Extended Release Oral Capsule,Propranolol hidroklorür 60 mg uzatılmış salımlı kapsül (24 saatlik)
+ilac,349353,hydrochlorothiazide 25 MG / valsartan 160 MG Oral Tablet,Hidroklorotiyazid 25 mg + valsartan 160 mg tablet
+ilac,310261,exemestane 25 MG Oral Tablet,Eksemestan 25 mg tablet
+ilac,854255,enoxaparin sodium 100 MG/ML Injectable Solution,Enoksaparin sodyum 100 mg/mL enjeksiyonluk çözelti
+ilac,312962,simvastatin 5 MG Oral Tablet,Simvastatin 5 mg tablet
+ilac,979464,hydrochlorothiazide 12.5 MG / losartan potassium 100 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + losartan potasyum 100 mg tablet"
+ilac,313212,tenecteplase 50 MG Injection,Tenekteplaz 50 mg enjeksiyon
+ilac,1306292,cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,Kobisistat 150 mg + elvitegravir 150 mg + emtrisitabin 200 mg + tenofovir disoproksil fumarat 300 mg tablet
+ilac,1014678,cetirizine hydrochloride 10 MG Oral Tablet,Setirizin hidroklorür 10 mg tablet
+ilac,1656356,sacubitril 97 MG / valsartan 103 MG Oral Tablet [Entresto],Sakubitril 97 mg + valsartan 103 mg tablet [Entresto]
+ilac,866511,metoprolol tartrate 100 MG Oral Tablet,Metoprolol tartarat 100 mg tablet
+ilac,979468,hydrochlorothiazide 12.5 MG / losartan potassium 50 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + losartan potasyum 50 mg tablet"
+ilac,898690,benazepril hydrochloride 20 MG Oral Tablet,Benazepril hidroklorür 20 mg tablet
+ilac,979092,Hydroxychloroquine Sulfate 200 MG Oral Tablet,Hidroksiklorokin sülfat 200 mg tablet
+ilac,827075,nebivolol 20 MG Oral Tablet [Bystolic],Nebivolol 20 mg tablet [Bystolic]
+ilac,197905,lovastatin 40 MG Oral Tablet,Lovastatin 40 mg tablet
+ilac,859419,rosuvastatin calcium 40 MG Oral Tablet,Rosuvastatin kalsiyum 40 mg tablet
+ilac,898687,benazepril hydrochloride 10 MG Oral Tablet,Benazepril hidroklorür 10 mg tablet
+ilac,199224,anastrozole 1 MG Oral Tablet,Anastrozol 1 mg tablet
+ilac,309362,clopidogrel 75 MG Oral Tablet,Klopidogrel 75 mg tablet
+ilac,898719,benazepril hydrochloride 40 MG Oral Tablet,Benazepril hidroklorür 40 mg tablet
+ilac,200064,letrozole 2.5 MG Oral Tablet,"Letrozol 2,5 mg tablet"
+ilac,1363309,Chlorpheniramine Maleate 4 MG Oral Tablet,Klorfeniramin maleat 4 mg tablet
+ilac,859421,rosuvastatin calcium 40 MG Oral Tablet [Crestor],Rosuvastatin kalsiyum 40 mg tablet [Crestor]
+ilac,896023,60 ACTUAT fluticasone propionate 0.1 MG/ACTUAT Dry Powder Inhaler [Flovent],"Flutikazon propiyonat 0,1 mg/doz kuru toz inhaler (60 doz) [Flovent]"
+ilac,349199,valsartan 80 MG Oral Tablet,Valsartan 80 mg tablet
+ilac,1483744,Naltrexone hydrochloride 50 MG Oral Tablet,Naltrekson hidroklorür 50 mg tablet
+ilac,476350,ezetimibe 10 MG / simvastatin 40 MG Oral Tablet,Ezetimib 10 mg + simvastatin 40 mg tablet
+ilac,238100,Lorazepam 2 MG/ML Injectable Solution,Lorazepam 2 mg/mL enjeksiyonluk çözelti
+ilac,1998774,Breath-Actuated 120 ACTUAT beclomethasone dipropionate 0.04 MG/ACTUAT Metered Dose Inhaler [Qvar],"Beklometazon dipropiyonat 0,04 mg/doz nefesle çalışan ölçülü doz inhaler (120 doz) [Qvar]"
+ilac,861654,pitavastatin calcium 4 MG Oral Tablet [Livalo],Pitavastatin kalsiyum 4 mg tablet [Livalo]
+ilac,1732186,100 ML Epirubicin Hydrochloride 2 MG/ML Injection,Epirubisin hidroklorür 2 mg/mL enjeksiyon (100 mL)
+ilac,1734919,Cyclophosphamide 1000 MG Injection,Siklofosfamid 1000 mg enjeksiyon
+ilac,1998772,Breath-Actuated 120 ACTUAT beclomethasone dipropionate 0.08 MG/ACTUAT Metered Dose Inhaler [Qvar],"Beklometazon dipropiyonat 0,08 mg/doz nefesle çalışan ölçülü doz inhaler (120 doz) [Qvar]"
+ilac,746763,NDA020503 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler [Proventil],"Salbutamol 0,09 mg/doz ölçülü doz inhaler (200 doz) [Proventil]"
+ilac,1536144,120 ACTUAT mometasone furoate 0.1 MG/ACTUAT Metered Dose Inhaler [Asmanex],"Mometazon furoat 0,1 mg/doz ölçülü doz inhaler (120 doz) [Asmanex]"
+ilac,845488,ramipril 1.25 MG Oral Capsule,"Ramipril 1,25 mg kapsül"
+ilac,312748,quinapril 10 MG Oral Tablet,Kinapril 10 mg tablet
+ilac,200095,irbesartan 150 MG Oral Tablet,İrbesartan 150 mg tablet
+ilac,199885,levofloxacin 500 MG Oral Tablet,Levofloksasin 500 mg tablet
+ilac,1437975,Glycopyrrolate 1.5 MG Oral Tablet [Glycate],"Glikopirolat 1,5 mg tablet [Glycate]"
+ilac,1791701,10 ML Fluorouracil 50 MG/ML Injection,Florourasil 50 mg/mL enjeksiyon (10 mL)
+ilac,856448,propranolol hydrochloride 10 MG Oral Tablet,Propranolol hidroklorür 10 mg tablet
+ilac,200284,hydrochlorothiazide 12.5 MG / valsartan 80 MG Oral Tablet,"Hidroklorotiyazid 12,5 mg + valsartan 80 mg tablet"
+ilac,636045,hydrochlorothiazide 25 MG / valsartan 320 MG Oral Tablet,Hidroklorotiyazid 25 mg + valsartan 320 mg tablet
+ilac,198334,sulfamethoxazole 400 MG / trimethoprim 80 MG Oral Tablet,Sülfametoksazol 400 mg + trimetoprim 80 mg tablet
+ilac,308429,atovaquone 150 MG/ML Oral Suspension,Atovakuon 150 mg/mL oral süspansiyon
+ilac,226719,etoposide 100 MG Injection [Etopophos],Etoposid 100 mg enjeksiyon [Etopophos]
+ilac,686924,carvedilol 3.125 MG Oral Tablet,"Karvedilol 3,125 mg tablet"
+ilac,1437975,glycopyrrolate 1.5 MG Oral Tablet [Glycate],"Glikopirolat 1,5 mg tablet [Glycate]"
+ilac,1747691,emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet,Emtrisitabin 200 mg + tenofovir alafenamid 25 mg tablet
+ilac,744842,raltegravir 400 MG Oral Tablet,Raltegravir 400 mg tablet
+ilac,1999667,bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet,Biktegravir 50 mg + emtrisitabin 200 mg + tenofovir alafenamid 25 mg tablet
+ilac,312615,predniSONE 20 MG Oral Tablet,Prednizon 20 mg tablet
+ilac,864706,methadone hydrochloride 10 MG Oral Tablet,Metadon hidroklorür 10 mg tablet
+ilac,763138,reteplase 10 UNT Injection,Reteplaz 10 ünite enjeksiyon
+ilac,854908,bisoprolol fumarate 10 MG / hydrochlorothiazide 6.25 MG Oral Tablet,"Bisoprolol fumarat 10 mg + hidroklorotiyazid 6,25 mg tablet"
+ilac,898359,amlodipine 5 MG / benazepril hydrochloride 40 MG Oral Capsule,Amlodipin 5 mg + benazepril hidroklorür 40 mg kapsül
+ilac,205326,lisinopril 30 MG Oral Tablet,Lisinopril 30 mg tablet
+ilac,1433873,dolutegravir 50 MG Oral Tablet,Dolutegravir 50 mg tablet
+ilac,859753,rosuvastatin calcium 20 MG Oral Tablet [Crestor],Rosuvastatin kalsiyum 20 mg tablet [Crestor]
+ilac,2003249,lamivudine 300 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,Lamivudin 300 mg + tenofovir disoproksil fumarat 300 mg tablet
+ilac,205923,1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen],Epoetin alfa 4000 ünite/mL enjeksiyon (1 mL) [Epogen]
+ilac,1114085,100 ML zoledronic acid 0.04 MG/ML Injection,"Zoledronik asit 0,04 mg/mL enjeksiyon (100 mL)"
+ilac,476556,emtricitabine 200 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,Emtrisitabin 200 mg + tenofovir disoproksil fumarat 300 mg tablet
+ilac,865098,Insulin Lispro 100 UNT/ML Injectable Solution [Humalog],İnsülin lispro 100 ünite/mL enjeksiyonluk çözelti [Humalog]
+ilac,1657981,20 ML tocilizumab 20 MG/ML Injection,Tosilizumab 20 mg/mL enjeksiyon (20 mL)
+ilac,859426,rosuvastatin calcium 5 MG Oral Tablet [Crestor],Rosuvastatin kalsiyum 5 mg tablet [Crestor]
+ilac,999998,amlodipine 5 MG / hydrochlorothiazide 12.5 MG / olmesartan medoxomil 40 MG [Tribenzor],"Amlodipin 5 mg + hidroklorotiyazid 12,5 mg + olmesartan medoksomil 40 mg [Tribenzor]"
+ilac,312749,quinapril 20 MG Oral Tablet,Kinapril 20 mg tablet
+ilac,856460,24 HR propranolol hydrochloride 120 MG Extended Release Oral Capsule,Propranolol hidroklorür 120 mg uzatılmış salımlı kapsül (24 saatlik)
+ilac,197903,lovastatin 10 MG Oral Tablet,Lovastatin 10 mg tablet
+ilac,200345,simvastatin 80 MG Oral Tablet,Simvastatin 80 mg tablet
+ilac,476349,ezetimibe 10 MG / simvastatin 20 MG Oral Tablet,Ezetimib 10 mg + simvastatin 20 mg tablet
+ilac,898367,benazepril hydrochloride 20 MG / hydrochlorothiazide 12.5 MG Oral Tablet,"Benazepril hidroklorür 20 mg + hidroklorotiyazid 12,5 mg tablet"
+vizit_neden,,Abnormal findings diagnostic imaging heart+coronary circulat (finding),Kalp ve koroner görüntülemede anormal bulgu
+vizit_neden,,Acute ST segment elevation myocardial infarction (disorder),Akut ST yükselmeli miyokard enfarktüsü (STEMI)
+vizit_neden,,Acute allergic reaction (disorder),Akut alerjik reaksiyon
+vizit_neden,,Acute bacterial sinusitis (disorder),Akut bakteriyel sinüzit
+vizit_neden,,Acute bronchitis (disorder),Akut bronşit
+vizit_neden,,Acute cholecystitis (disorder),Akut kolesistit
+vizit_neden,,Acute deep venous thrombosis (disorder),Akut derin ven trombozu
+vizit_neden,,Acute infective cystitis (disorder),Akut enfektif sistit
+vizit_neden,,Acute myeloid leukemia (disorder),Akut miyeloid lösemi
+vizit_neden,,Acute non-ST segment elevation myocardial infarction (disorder),Akut ST yükselmesiz miyokard enfarktüsü (NSTEMI)
+vizit_neden,,Acute pulmonary embolism (disorder),Akut pulmoner emboli
+vizit_neden,,Acute viral pharyngitis (disorder),Akut viral farenjit
+vizit_neden,,Administration of vaccine to produce active immunity (procedure),Aşı uygulaması
+vizit_neden,,Admission to clinical oncology department (procedure),Onkolojiye yatış
+vizit_neden,,Admission to hospice (procedure),Palyatif bakıma yatış
+vizit_neden,,Admission to intensive care unit (procedure),Yoğun bakıma yatış
+vizit_neden,,Admission to surgical department (procedure),Cerrahi servisine yatış
+vizit_neden,,Admission to surgical transplant department (procedure),Nakil cerrahisine yatış
+vizit_neden,,Admission to thoracic surgery department (procedure),Göğüs cerrahisine yatış
+vizit_neden,,Admission to ward (procedure),Servise yatış
+vizit_neden,,Adolescent idiopathic scoliosis (disorder),Adölesan idiyopatik skolyoz
+vizit_neden,,Allergic disorder follow-up assessment (regime/therapy),Alerji kontrol değerlendirmesi
+vizit_neden,,Allergic disorder initial assessment (regime/therapy),Alerji ilk değerlendirmesi
+vizit_neden,,Allergic disposition (finding),Alerjik yatkınlık
+vizit_neden,,Alveolitis of jaw (disorder),Çene alveoliti
+vizit_neden,,Alzheimer's disease (disorder),Alzheimer hastalığı
+vizit_neden,,Anemia (disorder),Anemi
+vizit_neden,,Aortic valve regurgitation (disorder),Aort kapak yetmezliği
+vizit_neden,,Aortic valve stenosis (disorder),Aort kapak darlığı
+vizit_neden,,Appendicitis (disorder),Apandisit
+vizit_neden,,Asthma (disorder),Astım
+vizit_neden,,Asthma follow-up (regime/therapy),Astım takibi
+vizit_neden,,Atopic dermatitis (disorder),Atopik dermatit
+vizit_neden,,Atrial fibrillation (disorder),Atriyal fibrilasyon
+vizit_neden,,Awaiting transplantation of bone marrow (situation),Kemik iliği nakli bekliyor
+vizit_neden,,Bacterial infectious disease (disorder),Bakteriyel enfeksiyon
+vizit_neden,,Bleeding from anus (disorder),Anal kanama
+vizit_neden,,Blighted ovum (disorder),Boş gebelik (anembriyonik)
+vizit_neden,,Bullet wound (disorder),Kurşun yarası
+vizit_neden,,Burn injury (morphologic abnormality),Yanık
+vizit_neden,,Cerebral palsy (disorder),Serebral palsi
+vizit_neden,,Cerebrovascular accident (disorder),İnme (serebrovasküler olay)
+vizit_neden,,Child attention deficit disorder (disorder),Çocukluk çağı dikkat eksikliği bozukluğu
+vizit_neden,,Childhood asthma (disorder),Çocukluk çağı astımı
+vizit_neden,,Cholecystectomy (procedure),Kolesistektomi
+vizit_neden,,Chronic congestive heart failure (disorder),Kronik konjestif kalp yetmezliği
+vizit_neden,,Chronic intractable migraine without aura (disorder),"Kronik dirençli migren, aurasız"
+vizit_neden,,Chronic obstructive bronchitis (disorder),Kronik obstrüktif bronşit
+vizit_neden,,Chronic pain (finding),Kronik ağrı
+vizit_neden,,Closed fracture of hip (disorder),Kapalı kalça kırığı
+vizit_neden,,Complete miscarriage (disorder),Tam düşük
+vizit_neden,,Complication occurring during pregnancy (disorder),Gebelik sırasında gelişen komplikasyon
+vizit_neden,,Concussion injury of brain (disorder),Beyin sarsıntısı
+vizit_neden,,Concussion with loss of consciousness (disorder),Bilinç kaybıyla birlikte beyin sarsıntısı
+vizit_neden,,Concussion with no loss of consciousness (disorder),Bilinç kaybı olmayan beyin sarsıntısı
+vizit_neden,,Congenital uterine anomaly (disorder),Doğumsal uterus anomalisi
+vizit_neden,,Consultation for treatment (procedure),Tedavi görüşmesi
+vizit_neden,,Contact dermatitis (disorder),Kontakt dermatit
+vizit_neden,,Contraception care (regime/therapy),Doğum kontrolü takibi
+vizit_neden,,Dependent drug abuse (disorder),Madde bağımlılığı
+vizit_neden,,Diabetes mellitus type 2 (disorder),Tip 2 diyabet
+vizit_neden,,Discussion about treatment (procedure),Tedavi hakkında görüşme
+vizit_neden,,Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),COVID-19
+vizit_neden,,Domiciliary or rest home patient evaluation and management (procedure),Evde veya bakımevinde hasta değerlendirmesi
+vizit_neden,,Drug rehabilitation and detoxification (regime/therapy),Madde bağımlılığı tedavisi
+vizit_neden,,Eggs (edible) (substance),Yumurta
+vizit_neden,,Emergency hospital admission (procedure),Acil yatış
+vizit_neden,,Emergency hospital admission for asthma (procedure),Astım nedeniyle acil yatış
+vizit_neden,,Emergency room admission (procedure),Acil servis başvurusu
+vizit_neden,,Encounter for check up (procedure),Kontrol muayenesi
+vizit_neden,,Encounter for problem (procedure),Sorun nedeniyle başvuru
+vizit_neden,,Encounter for symptom (procedure),Şikâyet nedeniyle başvuru
+vizit_neden,,Epidermal burn of skin (disorder),Epidermal cilt yanığı
+vizit_neden,,Essential hypertension (disorder),Esansiyel hipertansiyon
+vizit_neden,,Excessive salivation (disorder),Aşırı tükürük salgısı
+vizit_neden,,Familial Alzheimer's disease of early onset (disorder),Erken başlangıçlı ailesel Alzheimer hastalığı
+vizit_neden,,Fetus with chromosomal abnormality (disorder),Kromozom anomalili fetüs
+vizit_neden,,Fish (substance),Balık
+vizit_neden,,Follow-up consultation (procedure),Takip konsültasyonu
+vizit_neden,,Follow-up encounter (procedure),Takip görüşmesi
+vizit_neden,,Follow-up visit (procedure),Kontrol ziyareti
+vizit_neden,,Fracture of ankle (disorder),Ayak bileği kırığı
+vizit_neden,,Fracture of bone (disorder),Kemik kırığı
+vizit_neden,,Fracture of clavicle (disorder),Köprücük kemiği kırığı
+vizit_neden,,Fracture of forearm (disorder),Ön kol kırığı
+vizit_neden,,Fracture of mandible (disorder),Alt çene (mandibula) kırığı
+vizit_neden,,Fracture of rib (disorder),Kaburga kırığı
+vizit_neden,,Fracture of vertebral column with spinal cord injury (disorder),Omurilik yaralanması olan omurga kırığı
+vizit_neden,,Fracture of vertebral column without spinal cord injury (disorder),Omurilik yaralanması olmayan omurga kırığı
+vizit_neden,,Fracture subluxation of wrist (disorder),El bileğinde kırıklı subluksasyon
+vizit_neden,,Full thickness burn (disorder),Tam kalınlıkta yanık
+vizit_neden,,General examination of patient (procedure),Genel muayene
+vizit_neden,,Gingivitis (disorder),Diş eti iltihabı (gingivit)
+vizit_neden,,Gout,Gut
+vizit_neden,,Gunshot wound (disorder),Ateşli silah yaralanması
+vizit_neden,,Gynecology service (qualifier value),Jinekoloji
+vizit_neden,,History of aortic valve repair (situation),Aort kapak onarımı öyküsü
+vizit_neden,,History of aortic valve replacement (situation),Aort kapak replasmanı öyküsü
+vizit_neden,,History of artificial joint (situation),Yapay eklem öyküsü
+vizit_neden,,History of coronary artery bypass grafting (situation),Koroner arter baypas ameliyatı öyküsü
+vizit_neden,,Home visit (procedure),Ev ziyareti
+vizit_neden,,Homeless (finding),Evsiz
+vizit_neden,,Hospital admission  for observation (procedure),Gözlem için yatış
+vizit_neden,,Hospital admission (procedure),Hastaneye yatış
+vizit_neden,,Hospital admission for isolation (procedure),İzolasyon için yatış
+vizit_neden,,Human immunodeficiency virus infection (disorder),HIV enfeksiyonu
+vizit_neden,,Hyperlipidemia (disorder),Hiperlipidemi
+vizit_neden,,Hypoxemia (disorder),Hipoksemi
+vizit_neden,,Idiopathic atrophic hypothyroidism (disorder),İdiyopatik atrofik hipotiroidi
+vizit_neden,,Impacted molars (disorder),Gömülü azı dişi
+vizit_neden,,Indirect encounter (procedure),Dolaylı görüşme
+vizit_neden,,Initial psychiatric interview with mental status and evaluation (procedure),İlk psikiyatrik görüşme
+vizit_neden,,Injury of anterior cruciate ligament (disorder),Ön çapraz bağ yaralanması
+vizit_neden,,Injury of knee (disorder),Diz yaralanması
+vizit_neden,,Injury of medial collateral ligament of knee (disorder),Diz iç yan bağ yaralanması
+vizit_neden,,Injury of neck (disorder),Boyun yaralanması
+vizit_neden,,Injury of tendon of the rotator cuff of shoulder (disorder),Omuz rotator manşet tendon yaralanması
+vizit_neden,,Inpatient stay 3 days (finding),3 günlük yatış
+vizit_neden,,Ischemic heart disease (disorder),İskemik kalp hastalığı
+vizit_neden,,Laceration - injury (disorder),Kesi (laserasyon)
+vizit_neden,,Laparoscopic cholecystectomy (procedure),Laparoskopik kolesistektomi
+vizit_neden,,Leukemia  disease (disorder),Lösemi
+vizit_neden,,Localized  primary osteoarthritis of the hand (disorder),"El osteoartriti (lokalize, primer)"
+vizit_neden,,Loss of teeth (disorder),Diş kaybı
+vizit_neden,,Lupus erythematosus (disorder),Lupus eritematozus
+vizit_neden,,Major depression  single episode (disorder),"Majör depresyon, tek epizod"
+vizit_neden,,Major depressive disorder (disorder),Majör depresif bozukluk
+vizit_neden,,Malignant neoplasm of breast (disorder),Meme kanseri
+vizit_neden,,Malignant neoplasm of colon (disorder),Kolon kanseri
+vizit_neden,,Meningomyelocele (disorder),Meningomyelosel
+vizit_neden,,Metastatic malignant neoplasm to colon (disorder),Kolona metastaz
+vizit_neden,,Mitral valve regurgitation (disorder),Mitral kapak yetmezliği
+vizit_neden,,Multiple myeloma (disorder),Multipl miyelom
+vizit_neden,,Myocardial infarction (disorder),Miyokard enfarktüsü
+vizit_neden,,Neoplasm of prostate (disorder),Prostat neoplazmı
+vizit_neden,,Neuropathy due to type 2 diabetes mellitus (disorder),Tip 2 diyabete bağlı nöropati
+vizit_neden,,Non-small cell carcinoma of lung  TNM stage 1 (disorder),"Küçük hücreli dışı akciğer kanseri, TNM evre 1"
+vizit_neden,,Non-small cell lung cancer (disorder),Küçük hücreli dışı akciğer kanseri
+vizit_neden,,Non-urgent orthopedic admission (procedure),Planlı ortopedi yatışı
+vizit_neden,,Normal pregnancy (finding),Normal gebelik
+vizit_neden,,Obstetric emergency hospital admission (procedure),Acil obstetrik yatış
+vizit_neden,,Ophthalmic examination and evaluation (procedure),Göz muayenesi
+vizit_neden,,Opioid abuse,Opioid kötüye kullanımı
+vizit_neden,,Osteoarthritis of hip (disorder),Kalça osteoartriti
+vizit_neden,,Osteoarthritis of knee (disorder),Diz osteoartriti
+vizit_neden,,Osteoporosis (disorder),Osteoporoz
+vizit_neden,,Otitis media (disorder),Orta kulak iltihabı (otitis media)
+vizit_neden,,Outpatient procedure (procedure),Ayaktan işlem
+vizit_neden,,Overdose (disorder),Doz aşımı
+vizit_neden,,Overlapping malignant neoplasm of colon (disorder),Kolonda örtüşen malign neoplazm
+vizit_neden,,Partial thickness burn (disorder),Kısmi kalınlıkta yanık
+vizit_neden,,Patient encounter procedure (procedure),Hasta görüşmesi
+vizit_neden,,Patient referral for dental care (procedure),Diş hekimine sevk
+vizit_neden,,Patient transfer to intensive care unit (procedure),Yoğun bakıma nakil
+vizit_neden,,Patient transfer to skilled nursing facility (procedure),Bakım merkezine nakil
+vizit_neden,,Patient-initiated encounter (procedure),Hastanın kendi başvurusu
+vizit_neden,,Peanut (substance),Yer fıstığı
+vizit_neden,,Periodic reevaluation and management of healthy individual (procedure),Sağlıklı kişide periyodik muayene
+vizit_neden,,Polyp of colon (disorder),Kolon polipi
+vizit_neden,,Postnatal visit (regime/therapy),Doğum sonrası kontrol
+vizit_neden,,Postoperative follow-up visit (procedure),Ameliyat sonrası kontrol
+vizit_neden,,Postoperative visit (finding),Ameliyat sonrası muayene
+vizit_neden,,Posttraumatic stress disorder (disorder),Travma sonrası stres bozukluğu
+vizit_neden,,Pre-surgery evaluation (procedure),Ameliyat öncesi değerlendirme
+vizit_neden,,Prediabetes (finding),Prediyabet
+vizit_neden,,Preinfarction syndrome (disorder),Preenfarktüs sendromu (kararsız anjina)
+vizit_neden,,Prenatal initial visit (regime/therapy),İlk gebelik muayenesi
+vizit_neden,,Prenatal visit (regime/therapy),Gebelik takibi
+vizit_neden,,Preoperative coordination (regime/therapy),Ameliyat öncesi hazırlık
+vizit_neden,,Primary fibromyalgia syndrome (disorder),Primer fibromiyalji sendromu
+vizit_neden,,Primary malignant neoplasm of colon (disorder),Primer kolon kanseri
+vizit_neden,,Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder),"Primer küçük hücreli akciğer kanseri, TNM evre 1"
+vizit_neden,,Pulmonary emphysema (disorder),Akciğer amfizemi
+vizit_neden,,Pulmonic valve stenosis (disorder),Pulmoner kapak darlığı
+vizit_neden,,Pyelonephritis (disorder),Piyelonefrit
+vizit_neden,,Resorption of alveolar process due to dental trauma (disorder),Diş travmasına bağlı alveol kemiği rezorpsiyonu
+vizit_neden,,Rheumatoid arthritis (disorder),Romatoid artrit
+vizit_neden,,Rupture of patellar tendon (disorder),Patellar tendon rüptürü
+vizit_neden,,Screening for malignant neoplasm of breast (procedure),Meme kanseri taraması
+vizit_neden,,Screening for malignant neoplasm of colon (procedure),Kolon kanseri taraması
+vizit_neden,,Screening surveillance (regime/therapy),Tarama takibi
+vizit_neden,,Seizure disorder (disorder),Nöbet bozukluğu
+vizit_neden,,Sepsis (disorder),Sepsis
+vizit_neden,,Septic shock (disorder),Septik şok
+vizit_neden,,Shellfish (substance),Kabuklu deniz ürünü
+vizit_neden,,Sinusitis (disorder),Sinüzit
+vizit_neden,,Sleep disorder (disorder),Uyku bozukluğu
+vizit_neden,,Small cell carcinoma of lung (disorder),Küçük hücreli akciğer kanseri
+vizit_neden,,Sprain (morphologic abnormality),Burkulma
+vizit_neden,,Sterilization requested (situation),Sterilizasyon talebi
+vizit_neden,,Streptococcal sore throat (disorder),Streptokoksik boğaz enfeksiyonu
+vizit_neden,,Suicidal poisoning (disorder),Kasıtlı zehirlenme (intihar girişimi)
+vizit_neden,,Surgical procedure (procedure),Cerrahi işlem
+vizit_neden,,Suspected disease caused by Severe acute respiratory coronavirus 2 (situation),COVID-19 şüphesi
+vizit_neden,,Suspected lung cancer (situation),Akciğer kanseri şüphesi
+vizit_neden,,Suspected prostate cancer (situation),Prostat kanseri şüphesi
+vizit_neden,,Telemedicine consultation with patient (procedure),Uzaktan görüşme (teletıp)
+vizit_neden,,Telephone encounter (procedure),Telefon görüşmesi
+vizit_neden,,Tongue tie (disorder),Dil bağı
+vizit_neden,,Torus mandibularis (disorder),Torus mandibularis
+vizit_neden,,Torus palatinus (disorder),Torus palatinus
+vizit_neden,,Transfer to stepdown unit (procedure),Ara yoğun bakıma nakil
+vizit_neden,,Transition from acute care to home-health care (finding),Hastaneden evde bakıma geçiş
+vizit_neden,,Traumatic dislocation of temporomandibular joint (disorder),Temporomandibular eklemin travmatik çıkığı
+vizit_neden,,Traumatic injury of spinal cord and/or vertebral column (disorder),Omurilik ve/veya omurga travmatik yaralanması
+vizit_neden,,Tree nut (substance),Kuruyemiş
+vizit_neden,,Tricuspid valve regurgitation (disorder),Triküspit kapak yetmezliği
+vizit_neden,,Tubal pregnancy (disorder),Tubal (dış) gebelik
+vizit_neden,,Urgent care clinic (environment),Acil bakım polikliniği
+vizit_neden,,Videotelephony encounter (procedure),Görüntülü görüşme
+vizit_neden,,Viral sinusitis (disorder),Viral sinüzit
+vizit_neden,,Well child visit (procedure),Sağlam çocuk muayenesi
+vizit_neden,,Wheat (substance),Buğday
+vizit_neden,,ambulatory,Poliklinik
+vizit_neden,,emergency,Acil servis
+vizit_neden,,home,Evde
+vizit_neden,,hospice,Palyatif bakım
+vizit_neden,,inpatient,Yatan hasta
+vizit_neden,,outpatient,Ayaktan
+vizit_neden,,snf,Bakım merkezi
+vizit_neden,,urgentcare,Acil bakım
+vizit_neden,,virtual,Uzaktan
+vizit_neden,,wellness,Kontrol

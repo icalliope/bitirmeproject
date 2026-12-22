@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+
+# 5.000'lik setin büyük çıktıları (yeniden üretilir, bkz. README)
+ham_5000/
+yeni_5000/
+sentetik_5000/*.db
+sentetik_5000/hastalar.csv
+sentetik_5000/ilaclar.csv
+sentetik_5000/tahliller.csv
+sentetik_5000/tanilar.csv
+sentetik_5000/vizitler.csv

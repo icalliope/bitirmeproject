@@ -1,0 +1,11 @@
+﻿hasta_id,ad_soyad,yas,cinsiyet,diyabet_tani,neden_secildi,hba1c_sayisi,hba1c_ilk,hba1c_son,egfr_ilk,egfr_son
+H0189,Ali Doğan,73,E,2019-02-13,"2019 tanısından sonra HbA1c düşüyor, metformin 2019, statin 2022",11,6.4,8.1,93.0,86.0
+H0209,Mustafa Şimşek,68,E,2025-04-29,"Böbrek fonksiyonu yıllar içinde kötüleşiyor, KBH tanısı kayıtlı değil",11,5.9,6.4,54.0,38.0
+H0535,Orhan Şimşek,55,E,2018-08-08,"Tanıda HbA1c yükselmiş, metformine rağmen yüksek seyrediyor",12,6.2,10.4,104.0,98.0
+H0336,Mehmet Polat,76,E,2017-03-04,"Yüksek HbA1c kısmen düşüyor, eGFR de düşüyor",13,11.0,9.0,95.0,75.0
+H0894,Elif Çetin,70,K,2021-10-16,"HbA1c tanıda yüksek, önce düşüyor, sonra yeniden yükseliyor",11,6.0,8.9,97.0,90.0
+H0620,Sevgi Koç,71,K,2021-07-30,"HbA1c düşüyor, eGFR 60 altında",7,8.1,7.1,55.0,44.0
+H0120,Hatice Korkmaz,80,K,2014-06-20,"HbA1c kontrollü, uzun süreli diyabet",12,6.5,6.4,70.0,63.0
+H0722,Kemal Çelik,61,E,2022-09-09,"Yeni diyabet, HbA1c yavaş yükseliyor, KBH evre 1",10,5.8,7.6,104.0,91.0
+H0357,Emre Güneş,76,E,1984-07-18,"Çok uzun süreli diyabet, eGFR yavaş düşüyor",17,7.0,7.9,83.0,62.0
+H0561,Gülşen Güneş,36,K,2014-02-14,"Genç hasta, kontrollü diyabet",11,7.0,6.3,107.0,98.0
