@@ -11,3 +11,6 @@ sentetik_5000/ilaclar.csv
 sentetik_5000/tahliller.csv
 sentetik_5000/tanilar.csv
 sentetik_5000/vizitler.csv
+
+# Panelin ilk açılışta oluşturduğu veritabanı
+panel/veri/panel.db*

@@ -1,6 +1,6 @@
 # Bitirme Projesi: Dahiliye için klinik karar destek paneli
 
-Dahiliye polikliniğinde hekime yardımcı olacak bir karar destek panelinin verileri ve veri üretim kodu. Son karar her zaman hekimindir. Panel ve risk modeli henüz bu repoda değil.
+Dahiliye polikliniğinde hekime yardımcı olacak bir karar destek panelinin verileri ve veri üretim kodu. Son karar her zaman hekimindir. Demo paneli `panel/` klasöründedir; risk modeli henüz bu repoda değil.
 
 > **Bu repodaki hastalar sentetiktir (uydurmadır).** İsimler dahil hiçbir hasta kaydı gerçek bir kişiye ait değildir. NHANES klasörü ise ABD'de CDC'nin yayımladığı, kimlik bilgisi içermeyen, herkese açık gerçek araştırma verisidir.
 
@@ -8,11 +8,12 @@ Dahiliye polikliniğinde hekime yardımcı olacak bir karar destek panelinin ver
 
 | Klasör | İçinde ne var? |
 |---|---|
+| `panel/` | Türkçe demo paneli. Windows'ta `PANELI_AC.bat` ile açılır, 5.014 hastanın sıkıştırılmış veritabanı içindedir. Ayrıntılar: [OKUBENI](panel/OKUBENI.md) |
 | `NHANES/` | NHANES Ağustos 2021 - Ağustos 2023 verisinden 16 ham tablo (`.xpt`). Tablolar `SEQN` ile birleşir. |
 | `sentetik/` | 961 sentetik yetişkin hasta: veritabanı, CSV'ler, demo hastaları, üretim kodu ve ham Synthea çıktısı. Ayrıntılar: [OKUBENI](sentetik/OKUBENI.md) |
 | `sentetik_5000/` | 5.014 sentetik hastalık setin üretim kodu, Türkçe ad sözlüğü ve ham Synthea çıktısı. Ayrıntılar: [OKUBENI](sentetik_5000/OKUBENI.md) |
 
-5.000'lik setin veritabanı (184 MB) ve CSV'leri repoda **yoktur**, çünkü GitHub 100 MB'tan büyük dosyaları kabul etmez. Aşağıdaki adımlarla aynısı üretilir.
+5.000'lik setin veritabanı (184 MB) ve CSV'leri repoda **yoktur**, çünkü GitHub 100 MB'tan büyük dosyaları kabul etmez. Veritabanının sıkıştırılmış hali `panel/veri/` içindedir. CSV'ler aşağıdaki adımlarla yeniden üretilir.
 
 ## 5.000'lik seti yeniden üretme
 
