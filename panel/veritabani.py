@@ -48,9 +48,9 @@ CREATE INDEX IF NOT EXISTS ix_eklenen ON eklenen_tahliller(hasta_id);
 """
 
 
-def hazirla(hedef=VERITABANI, arsiv=ARSIV):
+def hazirla(hedef=None, arsiv=ARSIV):
     """İlk açılışta arşivi açar. Yarıda kesilirse bozuk veritabanı kalmaz."""
-    hedef = Path(hedef)
+    hedef = Path(hedef or VERITABANI)
     if not hedef.exists():
         gecici = hedef.with_name(f"{hedef.name}.{uuid.uuid4().hex}.tmp")
         try:
@@ -74,8 +74,8 @@ class _Baglanti(sqlite3.Connection):
             self.close()
 
 
-def baglan(yol=VERITABANI):
-    return sqlite3.connect(str(yol), timeout=10, factory=_Baglanti)
+def baglan(yol=None):
+    return sqlite3.connect(str(yol or VERITABANI), timeout=10, factory=_Baglanti)
 
 
 def _oku(yol, sql, *parametre):
@@ -83,11 +83,11 @@ def _oku(yol, sql, *parametre):
         return pd.read_sql_query(sql, b, params=parametre)
 
 
-def hastalar(yol=VERITABANI):
+def hastalar(yol=None):
     return _oku(yol, "SELECT hasta_id, ad_soyad, cinsiyet, dogum_tarihi FROM hastalar ORDER BY hasta_id")
 
 
-def tahliller(hasta_id, yol=VERITABANI):
+def tahliller(hasta_id, yol=None):
     """Sayısal tahliller: hazır kayıtlar ve panelden eklenip iptal edilmeyenler, eskiden yeniye."""
     d = _oku(yol, """
         SELECT tarih, loinc, test, test_tr, deger, birim, kaynak, 0 AS sira
@@ -101,7 +101,7 @@ def tahliller(hasta_id, yol=VERITABANI):
     return d
 
 
-def ilaclar(hasta_id, yol=VERITABANI):
+def ilaclar(hasta_id, yol=None):
     d = _oku(yol, """SELECT ilac_tr, ilac, rxnorm, baslangic, bitis, recete_sayisi, neden_tr, kaynak
                      FROM ilaclar WHERE hasta_id = ? ORDER BY baslangic DESC, ilac_tr""", hasta_id)
     for s in ("baslangic", "bitis"):
@@ -110,7 +110,7 @@ def ilaclar(hasta_id, yol=VERITABANI):
     return d
 
 
-def tanilar(hasta_id, yol=VERITABANI):
+def tanilar(hasta_id, yol=None):
     """Bitiş tarihi olmayan hastalık tanıları. Sosyal durum ve bulgu kayıtları alınmaz."""
     d = _oku(yol, """SELECT tani_tr, snomed, MIN(baslangic) AS baslangic FROM tanilar
                      WHERE hasta_id = ? AND bitis IS NULL
@@ -121,7 +121,7 @@ def tanilar(hasta_id, yol=VERITABANI):
     return d
 
 
-def ekle(hasta_id, satirlar, yol=VERITABANI):
+def ekle(hasta_id, satirlar, yol=None):
     """Aynı sonuçtan doğan satırları tek işlemde yazar, grup numarasını döndürür."""
     grup, simdi = uuid.uuid4().hex, datetime.now().isoformat(timespec="seconds")
     with baglan(yol) as b:
@@ -134,13 +134,13 @@ def ekle(hasta_id, satirlar, yol=VERITABANI):
     return grup
 
 
-def eklenenler(hasta_id, yol=VERITABANI):
+def eklenenler(hasta_id, yol=None):
     return _oku(yol, """SELECT grup, tarih, test_tr, deger, birim, girilen_deger, girilen_birim, kaynak, eklenme_zamani
                         FROM eklenen_tahliller WHERE hasta_id = ? AND iptal_zamani IS NULL
                         ORDER BY id DESC""", hasta_id)
 
 
-def geri_al(grup, yol=VERITABANI):
+def geri_al(grup, yol=None):
     with baglan(yol) as b:
         b.execute("UPDATE eklenen_tahliller SET iptal_zamani = ? WHERE grup = ? AND iptal_zamani IS NULL",
                   (datetime.now().isoformat(timespec="seconds"), grup))

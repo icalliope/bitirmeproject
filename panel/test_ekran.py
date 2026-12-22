@@ -1,10 +1,24 @@
 """Paneli tarayıcısız çalıştırır: demo hastalarının hepsi hatasız açılmalı, yeni tahlil eklenip geri alınabilmeli."""
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from streamlit.testing.v1 import AppTest
 
+import veritabani
+
 
 class Ekran(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        # asıl veri/panel.db dosyasına dokunulmaz
+        klasor = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(klasor.cleanup)
+        yama = mock.patch.object(veritabani, "VERITABANI", Path(klasor.name) / "test.db")
+        yama.start()
+        cls.addClassCleanup(yama.stop)
+
     def setUp(self):
         self.e = AppTest.from_file("app.py", default_timeout=60).run()
         self.assertFalse(self.e.exception)
