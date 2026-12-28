@@ -18,6 +18,10 @@
    "kacan": 5
   },
   "var_yok_karisan": 4,
+  "sure_metinde_yazan": {
+   "dogru": 16,
+   "toplam": 34
+  },
   "sure": {
    "dogru": 18,
    "toplam": 26

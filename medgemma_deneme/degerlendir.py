@@ -80,7 +80,7 @@ def f1(dp, yp, yn):
 
 def puanla(ornekler, tahminler):
     say = {"var": [0, 0, 0], "yok": [0, 0, 0]}
-    sure_d = sure_t = ters = tam = 0
+    sure_d = sure_t = yazan_d = yazan_t = ters = tam = 0
     hatalar = []
     for o, t in zip(ornekler, tahminler):
         t = t or []
@@ -90,7 +90,11 @@ def puanla(ornekler, tahminler):
             say[ad][0] += len(b & g); say[ad][1] += len(b - g); say[ad][2] += len(g - b)
         ters += len(set(v) & set(o["yok"])) + len(y & set(o["var"]))
         ys = []
-        for ad, g in o["var"].items():       # süre yalnızca bulunan belirtilerde ölçülür
+        for ad, g in o["var"].items():
+            if g not in ("?", None):         # metinde süresi yazan her belirti; kaçan belirti yanlış sayılır
+                yazan_t += 1
+                yazan_d += ad in v and sure_dogru(g, v[ad])
+            # "sure" ise yalnızca yöntemin bulduğu belirtilerde ölçülür, paydası yönteme göre değişir
             if ad in v and g != "?":
                 sure_t += 1
                 if sure_dogru(g, v[ad]): sure_d += 1
@@ -101,6 +105,7 @@ def puanla(ornekler, tahminler):
         if any(h[k] for k in h if k not in ("id", "metin")): hatalar.append(h)
         else: tam += 1
     return {"var_olan": f1(*say["var"]), "olumsuz": f1(*say["yok"]), "var_yok_karisan": ters,
+            "sure_metinde_yazan": {"dogru": yazan_d, "toplam": yazan_t},
             "sure": {"dogru": sure_d, "toplam": sure_t}, "tamamen_dogru_sikayet": tam,
             "sikayet": len(ornekler), "hatalar": hatalar}
 
