@@ -1,0 +1,317 @@
+[
+ {
+  "id": 1,
+  "metin": "2 haftadır halsizim, çok su içiyorum.",
+  "var": {
+   "halsizlik": 14,
+   "cok_su_icme": 14
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 2,
+  "metin": "Üç gündür ateşim var, öksürüyorum, balgam da geliyor.",
+  "var": {
+   "ates": 3,
+   "oksuruk": 3,
+   "balgam": 3
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 3,
+  "metin": "Başım ağrıyor ama bulantım yok.",
+  "var": {
+   "bas_agrisi": null
+  },
+  "yok": [
+   "bulanti"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 4,
+  "metin": "Son 3 ayda hiç diyet yapmadan 8 kilo verdim, sürekli de susuyorum.",
+  "var": {
+   "kilo_kaybi": 90,
+   "cok_su_icme": "?"
+  },
+  "yok": [],
+  "ozellik": "süre"
+ },
+ {
+  "id": 5,
+  "metin": "gece 4-5 kere tuvalete kalkıyorum uykum bölünüyor, bi aydır böyle",
+  "var": {
+   "gece_idrara_kalkma": 30
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 6,
+  "metin": "Merdiven çıkarken nefesim kesiliyor. Göğsümde ağrı olmuyor. Yaklaşık 6 aydır var.",
+  "var": {
+   "nefes_darligi": 180
+  },
+  "yok": [
+   "gogus_agrisi"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 7,
+  "metin": "ayaklarim karincalaniyor geceleri daha cok oluyo 1 yildir var",
+  "var": {
+   "uyusma": 365
+  },
+  "yok": [],
+  "ozellik": "yazım"
+ },
+ {
+  "id": 8,
+  "metin": "Midem yanıyor, yemekten sonra ağzıma acı su geliyor. 10 gündür böyle.",
+  "var": {
+   "mide_yanmasi": 10
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 9,
+  "metin": "Tansiyon ilacım bitti, reçete yazdırmaya geldim. Bir şikâyetim yok.",
+  "var": {},
+  "yok": [],
+  "ozellik": "belirti yok"
+ },
+ {
+  "id": 10,
+  "metin": "Annemde şeker hastalığı var, ben de çok su içiyorum diye korktum. Sık idrara çıkmıyorum.",
+  "var": {
+   "cok_su_icme": null
+  },
+  "yok": [
+   "sik_idrara_cikma"
+  ],
+  "ozellik": "başkası"
+ },
+ {
+  "id": 11,
+  "metin": "Dünden beri kusuyorum, ishalim de var. Ateşim yok.",
+  "var": {
+   "kusma": 1,
+   "ishal": 1
+  },
+  "yok": [
+   "ates"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 12,
+  "metin": "Kalbim küt küt atıyor bazen, bir de elim ayağım titriyor. 2 aydır kilo da veriyorum, iştahım yerinde.",
+  "var": {
+   "carpinti": "?",
+   "kilo_kaybi": 60
+  },
+  "yok": [
+   "istahsizlik"
+  ],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 13,
+  "metin": "Bacaklarım akşama doğru davul gibi oluyor, sabah iniyor. Bir haftadır.",
+  "var": {
+   "bacak_sismesi": 7
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 14,
+  "metin": "Beş yıldır diz ağrım var, son iki haftadır da belim ağrıyor.",
+  "var": {
+   "eklem_agrisi": 1825,
+   "bel_sirt_agrisi": 14
+  },
+  "yok": [],
+  "ozellik": "iki süre"
+ },
+ {
+  "id": 15,
+  "metin": "Hiç halim yok, kolumu kaldıracak gücüm kalmadı.",
+  "var": {
+   "halsizlik": null
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 16,
+  "metin": "Yediğim hiçbir şeyin tadı yok, canım yemek istemiyor. 20 gündür böyleyim.",
+  "var": {
+   "istahsizlik": 20
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 17,
+  "metin": "İdrar yaparken yanma oluyor, sık sık tuvalete gidiyorum. 4 gün oldu.",
+  "var": {
+   "idrarda_yanma": 4,
+   "sik_idrara_cikma": 4
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 18,
+  "metin": "Geçen ay öksürüğüm vardı, geçti. Şimdi sadece boğazım ağrıyor, 2 gündür.",
+  "var": {
+   "bogaz_agrisi": 2
+  },
+  "yok": [
+   "oksuruk"
+  ],
+  "ozellik": "geçmiş"
+ },
+ {
+  "id": 19,
+  "metin": "Başım dönüyor, ayağa kalkınca gözüm kararıyor. Bayılmadım hiç. Bir haftadır devam ediyor.",
+  "var": {
+   "bas_donmesi": 7
+  },
+  "yok": [
+   "bayilma"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 20,
+  "metin": "saçlarım avuç avuç dökülüyor, kilo aldım, hep üşüyorum. 5-6 aydır",
+  "var": {
+   "sac_dokulmesi": [
+    150,
+    180
+   ],
+   "kilo_alma": [
+    150,
+    180
+   ],
+   "usume": [
+    150,
+    180
+   ]
+  },
+  "yok": [],
+  "ozellik": "süre aralığı"
+ },
+ {
+  "id": 21,
+  "metin": "Gözlerim bulanık görüyor bir haftadır, ağzım kupkuru.",
+  "var": {
+   "bulanik_gorme": 7,
+   "agiz_kurulugu": "?"
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 22,
+  "metin": "Karnım şişiyor, gaz yapıyor, tuvalete 4-5 günde bir çıkabiliyorum. 2 aydır böyle.",
+  "var": {
+   "siskinlik": 60,
+   "kabizlik": 60
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 23,
+  "metin": "Göğsümün ortasına öküz oturmuş gibi, yürüyünce artıyor, durunca geçiyor. 3 gündür var.",
+  "var": {
+   "gogus_agrisi": 3
+  },
+  "yok": [],
+  "ozellik": "günlük dil"
+ },
+ {
+  "id": 24,
+  "metin": "Gece çarşafı değiştirecek kadar terliyorum, 1,5 aydır. Ateşimi ölçtüm, normal.",
+  "var": {
+   "gece_terlemesi": 45
+  },
+  "yok": [
+   "ates"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 25,
+  "metin": "Yemek yiyorum yarım saat sonra yine acıkıyorum, doymuyorum bir türlü. Kilo vermedim.",
+  "var": {
+   "cok_acikma": null
+  },
+  "yok": [
+   "kilo_kaybi"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 26,
+  "metin": "Her yerim kaşınıyor, özellikle geceleri. Üç haftadır uyuyamıyorum bu yüzden.",
+  "var": {
+   "kasinti": "?",
+   "uykusuzluk": 21
+  },
+  "yok": [],
+  "ozellik": "temel"
+ },
+ {
+  "id": 27,
+  "metin": "Halsizliğim yok, ateşim yok, sadece 2 gündür karnım ağrıyor.",
+  "var": {
+   "karin_agrisi": 2
+  },
+  "yok": [
+   "halsizlik",
+   "ates"
+  ],
+  "ozellik": "olumsuz"
+ },
+ {
+  "id": 28,
+  "metin": "grip gibiyim butun kaslarim agriyo titreme geldi dun aksamdan beri",
+  "var": {
+   "kas_agrisi": 1,
+   "usume": 1
+  },
+  "yok": [],
+  "ozellik": "yazım"
+ },
+ {
+  "id": 29,
+  "metin": "Kontrol için geldim, kan tahlili istiyorum. Çarpıntım vardı ilaçtan sonra kalmadı.",
+  "var": {},
+  "yok": [
+   "carpinti"
+  ],
+  "ozellik": "geçmiş"
+ },
+ {
+  "id": 30,
+  "metin": "Midem bulanıyor ama kusmadım, 5 gündür iştahım da yok.",
+  "var": {
+   "bulanti": "?",
+   "istahsizlik": 5
+  },
+  "yok": [
+   "kusma"
+  ],
+  "ozellik": "olumsuz"
+ }
+]

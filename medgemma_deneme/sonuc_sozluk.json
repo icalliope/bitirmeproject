@@ -1,0 +1,701 @@
+{
+ "yontem": "sozluk",
+ "puan": {
+  "var_olan": {
+   "kesinlik": 0.829,
+   "duyarlilik": 0.674,
+   "f1": 0.744,
+   "dogru": 29,
+   "fazladan": 6,
+   "kacan": 14
+  },
+  "olumsuz": {
+   "kesinlik": 1.0,
+   "duyarlilik": 0.615,
+   "f1": 0.762,
+   "dogru": 8,
+   "fazladan": 0,
+   "kacan": 5
+  },
+  "var_yok_karisan": 4,
+  "sure": {
+   "dogru": 18,
+   "toplam": 26
+  },
+  "tamamen_dogru_sikayet": 9,
+  "sikayet": 30,
+  "hatalar": [
+   {
+    "id": 4,
+    "metin": "Son 3 ayda hiç diyet yapmadan 8 kilo verdim, sürekli de susuyorum.",
+    "kacan": [],
+    "fazladan": [
+     "usume"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "kilo_kaybi: beklenen 90, bulunan None"
+    ]
+   },
+   {
+    "id": 5,
+    "metin": "gece 4-5 kere tuvalete kalkıyorum uykum bölünüyor, bi aydır böyle",
+    "kacan": [
+     "gece_idrara_kalkma"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 6,
+    "metin": "Merdiven çıkarken nefesim kesiliyor. Göğsümde ağrı olmuyor. Yaklaşık 6 aydır var.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "nefes_darligi: beklenen 180, bulunan None"
+    ]
+   },
+   {
+    "id": 8,
+    "metin": "Midem yanıyor, yemekten sonra ağzıma acı su geliyor. 10 gündür böyle.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "mide_yanmasi: beklenen 10, bulunan None"
+    ]
+   },
+   {
+    "id": 10,
+    "metin": "Annemde şeker hastalığı var, ben de çok su içiyorum diye korktum. Sık idrara çıkmıyorum.",
+    "kacan": [],
+    "fazladan": [
+     "sik_idrara_cikma"
+    ],
+    "kacan_yok": [
+     "sik_idrara_cikma"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 11,
+    "metin": "Dünden beri kusuyorum, ishalim de var. Ateşim yok.",
+    "kacan": [],
+    "fazladan": [
+     "usume"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 12,
+    "metin": "Kalbim küt küt atıyor bazen, bir de elim ayağım titriyor. 2 aydır kilo da veriyorum, iştahım yerinde.",
+    "kacan": [
+     "carpinti",
+     "kilo_kaybi"
+    ],
+    "fazladan": [],
+    "kacan_yok": [
+     "istahsizlik"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 13,
+    "metin": "Bacaklarım akşama doğru davul gibi oluyor, sabah iniyor. Bir haftadır.",
+    "kacan": [
+     "bacak_sismesi"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 15,
+    "metin": "Hiç halim yok, kolumu kaldıracak gücüm kalmadı.",
+    "kacan": [
+     "halsizlik"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 16,
+    "metin": "Yediğim hiçbir şeyin tadı yok, canım yemek istemiyor. 20 gündür böyleyim.",
+    "kacan": [
+     "istahsizlik"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 17,
+    "metin": "İdrar yaparken yanma oluyor, sık sık tuvalete gidiyorum. 4 gün oldu.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "idrarda_yanma: beklenen 4, bulunan None",
+     "sik_idrara_cikma: beklenen 4, bulunan None"
+    ]
+   },
+   {
+    "id": 18,
+    "metin": "Geçen ay öksürüğüm vardı, geçti. Şimdi sadece boğazım ağrıyor, 2 gündür.",
+    "kacan": [],
+    "fazladan": [
+     "oksuruk"
+    ],
+    "kacan_yok": [
+     "oksuruk"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 19,
+    "metin": "Başım dönüyor, ayağa kalkınca gözüm kararıyor. Bayılmadım hiç. Bir haftadır devam ediyor.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "bas_donmesi: beklenen 7, bulunan None"
+    ]
+   },
+   {
+    "id": 20,
+    "metin": "saçlarım avuç avuç dökülüyor, kilo aldım, hep üşüyorum. 5-6 aydır",
+    "kacan": [
+     "sac_dokulmesi"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "kilo_alma: beklenen [150, 180], bulunan None",
+     "usume: beklenen [150, 180], bulunan None"
+    ]
+   },
+   {
+    "id": 21,
+    "metin": "Gözlerim bulanık görüyor bir haftadır, ağzım kupkuru.",
+    "kacan": [
+     "agiz_kurulugu"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 22,
+    "metin": "Karnım şişiyor, gaz yapıyor, tuvalete 4-5 günde bir çıkabiliyorum. 2 aydır böyle.",
+    "kacan": [
+     "kabizlik",
+     "siskinlik"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 23,
+    "metin": "Göğsümün ortasına öküz oturmuş gibi, yürüyünce artıyor, durunca geçiyor. 3 gündür var.",
+    "kacan": [
+     "gogus_agrisi"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 24,
+    "metin": "Gece çarşafı değiştirecek kadar terliyorum, 1,5 aydır. Ateşimi ölçtüm, normal.",
+    "kacan": [
+     "gece_terlemesi"
+    ],
+    "fazladan": [
+     "ates"
+    ],
+    "kacan_yok": [
+     "ates"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 25,
+    "metin": "Yemek yiyorum yarım saat sonra yine acıkıyorum, doymuyorum bir türlü. Kilo vermedim.",
+    "kacan": [
+     "cok_acikma"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 29,
+    "metin": "Kontrol için geldim, kan tahlili istiyorum. Çarpıntım vardı ilaçtan sonra kalmadı.",
+    "kacan": [],
+    "fazladan": [
+     "carpinti"
+    ],
+    "kacan_yok": [
+     "carpinti"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 30,
+    "metin": "Midem bulanıyor ama kusmadım, 5 gündür iştahım da yok.",
+    "kacan": [
+     "istahsizlik"
+    ],
+    "fazladan": [],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   }
+  ],
+  "okunamayan_cevap": 0
+ },
+ "cevaplar": [
+  {
+   "id": 1,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "halsizlik",
+     "durum": "var",
+     "sure_gun": 14.0
+    },
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": 14.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 2,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "ates",
+     "durum": "var",
+     "sure_gun": 3.0
+    },
+    {
+     "belirti": "oksuruk",
+     "durum": "var",
+     "sure_gun": 3.0
+    },
+    {
+     "belirti": "balgam",
+     "durum": "var",
+     "sure_gun": 3.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 3,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "bas_agrisi",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "bulanti",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 4,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "kilo_kaybi",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "usume",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 5,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 6,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "nefes_darligi",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "gogus_agrisi",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 7,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "uyusma",
+     "durum": "var",
+     "sure_gun": 365.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 8,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "mide_yanmasi",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 9,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 10,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "sik_idrara_cikma",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 11,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "usume",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "kusma",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "ishal",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "ates",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 12,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 13,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 14,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "eklem_agrisi",
+     "durum": "var",
+     "sure_gun": 1825.0
+    },
+    {
+     "belirti": "bel_sirt_agrisi",
+     "durum": "var",
+     "sure_gun": 14.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 15,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 16,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 17,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "idrarda_yanma",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "sik_idrara_cikma",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 18,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "oksuruk",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "bogaz_agrisi",
+     "durum": "var",
+     "sure_gun": 2.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 19,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "bas_donmesi",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "bayilma",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 20,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "kilo_alma",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "usume",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 21,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "bulanik_gorme",
+     "durum": "var",
+     "sure_gun": 7.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 22,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 23,
+   "ham": null,
+   "tahmin": [],
+   "saniye": 0.0
+  },
+  {
+   "id": 24,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "ates",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 25,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "kilo_kaybi",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 26,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "kasinti",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "uykusuzluk",
+     "durum": "var",
+     "sure_gun": 21.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 27,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "halsizlik",
+     "durum": "yok",
+     "sure_gun": null
+    },
+    {
+     "belirti": "ates",
+     "durum": "yok",
+     "sure_gun": null
+    },
+    {
+     "belirti": "karin_agrisi",
+     "durum": "var",
+     "sure_gun": 2.0
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 28,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "usume",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "kas_agrisi",
+     "durum": "var",
+     "sure_gun": 1
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 29,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "carpinti",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  },
+  {
+   "id": 30,
+   "ham": null,
+   "tahmin": [
+    {
+     "belirti": "bulanti",
+     "durum": "var",
+     "sure_gun": 5.0
+    },
+    {
+     "belirti": "kusma",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 0.0
+  }
+ ]
+}
