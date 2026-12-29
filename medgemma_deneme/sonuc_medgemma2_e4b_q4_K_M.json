@@ -1,0 +1,611 @@
+{
+ "yontem": "medgemma2:e4b-q4_K_M",
+ "puan": {
+  "var_olan": {
+   "kesinlik": 0.891,
+   "duyarlilik": 0.953,
+   "f1": 0.921,
+   "dogru": 41,
+   "fazladan": 5,
+   "kacan": 2
+  },
+  "olumsuz": {
+   "kesinlik": 1.0,
+   "duyarlilik": 0.769,
+   "f1": 0.87,
+   "dogru": 10,
+   "fazladan": 0,
+   "kacan": 3
+  },
+  "var_yok_karisan": 1,
+  "sure_metinde_yazan": {
+   "dogru": 31,
+   "toplam": 34
+  },
+  "sure": {
+   "dogru": 35,
+   "toplam": 36
+  },
+  "tamamen_dogru_sikayet": 23,
+  "sikayet": 30,
+  "hatalar": [
+   {
+    "id": 8,
+    "metin": "Midem yanıyor, yemekten sonra ağzıma acı su geliyor. 10 gündür böyle.",
+    "kacan": [],
+    "fazladan": [
+     "kusma"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 12,
+    "metin": "Kalbim küt küt atıyor bazen, bir de elim ayağım titriyor. 2 aydır kilo da veriyorum, iştahım yerinde.",
+    "kacan": [],
+    "fazladan": [
+     "uyusma"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 20,
+    "metin": "saçlarım avuç avuç dökülüyor, kilo aldım, hep üşüyorum. 5-6 aydır",
+    "kacan": [
+     "usume"
+    ],
+    "fazladan": [
+     "ates"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 24,
+    "metin": "Gece çarşafı değiştirecek kadar terliyorum, 1,5 aydır. Ateşimi ölçtüm, normal.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [
+     "ates"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": [
+     "gece_terlemesi: beklenen 45, bulunan 30"
+    ]
+   },
+   {
+    "id": 28,
+    "metin": "grip gibiyim butun kaslarim agriyo titreme geldi dun aksamdan beri",
+    "kacan": [
+     "usume"
+    ],
+    "fazladan": [
+     "ates"
+    ],
+    "kacan_yok": [],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 29,
+    "metin": "Kontrol için geldim, kan tahlili istiyorum. Çarpıntım vardı ilaçtan sonra kalmadı.",
+    "kacan": [],
+    "fazladan": [
+     "carpinti"
+    ],
+    "kacan_yok": [
+     "carpinti"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   },
+   {
+    "id": 30,
+    "metin": "Midem bulanıyor ama kusmadım, 5 gündür iştahım da yok.",
+    "kacan": [],
+    "fazladan": [],
+    "kacan_yok": [
+     "kusma"
+    ],
+    "fazladan_yok": [],
+    "yanlis_sure": []
+   }
+  ],
+  "okunamayan_cevap": 0
+ },
+ "cevaplar": [
+  {
+   "id": 1,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"halsizlik\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"hafta\"},{\"belirti\":\"cok_su_icme\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"hafta\"}]}",
+   "tahmin": [
+    {
+     "belirti": "halsizlik",
+     "durum": "var",
+     "sure_gun": 14
+    },
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": 14
+    }
+   ],
+   "saniye": 10.7
+  },
+  {
+   "id": 2,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"ates\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"gun\"},{\"belirti\":\"oksuruk\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"gun\"},{\"belirti\":\"balgam\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "ates",
+     "durum": "var",
+     "sure_gun": 3
+    },
+    {
+     "belirti": "oksuruk",
+     "durum": "var",
+     "sure_gun": 3
+    },
+    {
+     "belirti": "balgam",
+     "durum": "var",
+     "sure_gun": 3
+    }
+   ],
+   "saniye": 13.1
+  },
+  {
+   "id": 3,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"bas_agrisi\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"bulanti\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "bas_agrisi",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "bulanti",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 9.9
+  },
+  {
+   "id": 4,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"kilo_kaybi\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"ay\"},{\"belirti\":\"cok_su_icme\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "kilo_kaybi",
+     "durum": "var",
+     "sure_gun": 90
+    },
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 10.6
+  },
+  {
+   "id": 5,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"gece_idrara_kalkma\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"ay\"}]}",
+   "tahmin": [
+    {
+     "belirti": "gece_idrara_kalkma",
+     "durum": "var",
+     "sure_gun": 30
+    }
+   ],
+   "saniye": 7.8
+  },
+  {
+   "id": 6,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"nefes_darligi\",\"durum\":\"var\",\"sure_sayi\":6,\"sure_birim\":\"ay\"},{\"belirti\":\"gogus_agrisi\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "nefes_darligi",
+     "durum": "var",
+     "sure_gun": 180
+    },
+    {
+     "belirti": "gogus_agrisi",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 10.9
+  },
+  {
+   "id": 7,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"uyusma\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"yil\"}]}",
+   "tahmin": [
+    {
+     "belirti": "uyusma",
+     "durum": "var",
+     "sure_gun": 365
+    }
+   ],
+   "saniye": 7.1
+  },
+  {
+   "id": 8,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"mide_yanmasi\",\"durum\":\"var\",\"sure_sayi\":10,\"sure_birim\":\"gun\"},{\"belirti\":\"kusma\",\"durum\":\"var\",\"sure_sayi\":10,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "mide_yanmasi",
+     "durum": "var",
+     "sure_gun": 10
+    },
+    {
+     "belirti": "kusma",
+     "durum": "var",
+     "sure_gun": 10
+    }
+   ],
+   "saniye": 11.2
+  },
+  {
+   "id": 9,
+   "ham": "{\"belirtiler\":[]}",
+   "tahmin": [],
+   "saniye": 3.7
+  },
+  {
+   "id": 10,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"cok_su_icme\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"sik_idrara_cikma\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "cok_su_icme",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "sik_idrara_cikma",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 11.2
+  },
+  {
+   "id": 11,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"kusma\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"gun\"},{\"belirti\":\"ishal\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"gun\"},{\"belirti\":\"ates\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "kusma",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "ishal",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "ates",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 12.9
+  },
+  {
+   "id": 12,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"carpinti\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"uyusma\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"kilo_kaybi\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"ay\"},{\"belirti\":\"istahsizlik\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "carpinti",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "uyusma",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "kilo_kaybi",
+     "durum": "var",
+     "sure_gun": 60
+    },
+    {
+     "belirti": "istahsizlik",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 16.9
+  },
+  {
+   "id": 13,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"bacak_sismesi\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"hafta\"}]}",
+   "tahmin": [
+    {
+     "belirti": "bacak_sismesi",
+     "durum": "var",
+     "sure_gun": 7
+    }
+   ],
+   "saniye": 7.3
+  },
+  {
+   "id": 14,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"eklem_agrisi\",\"durum\":\"var\",\"sure_sayi\":5,\"sure_birim\":\"yil\"},{\"belirti\":\"bel_sirt_agrisi\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"hafta\"}]}",
+   "tahmin": [
+    {
+     "belirti": "eklem_agrisi",
+     "durum": "var",
+     "sure_gun": 1825
+    },
+    {
+     "belirti": "bel_sirt_agrisi",
+     "durum": "var",
+     "sure_gun": 14
+    }
+   ],
+   "saniye": 11.1
+  },
+  {
+   "id": 15,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"halsizlik\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "halsizlik",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 6.7
+  },
+  {
+   "id": 16,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"istahsizlik\",\"durum\":\"var\",\"sure_sayi\":20,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "istahsizlik",
+     "durum": "var",
+     "sure_gun": 20
+    }
+   ],
+   "saniye": 7.3
+  },
+  {
+   "id": 17,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"idrarda_yanma\",\"durum\":\"var\",\"sure_sayi\":4,\"sure_birim\":\"gun\"},{\"belirti\":\"sik_idrara_cikma\",\"durum\":\"var\",\"sure_sayi\":4,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "idrarda_yanma",
+     "durum": "var",
+     "sure_gun": 4
+    },
+    {
+     "belirti": "sik_idrara_cikma",
+     "durum": "var",
+     "sure_gun": 4
+    }
+   ],
+   "saniye": 11.3
+  },
+  {
+   "id": 18,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"oksuruk\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"bogaz_agrisi\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "oksuruk",
+     "durum": "yok",
+     "sure_gun": null
+    },
+    {
+     "belirti": "bogaz_agrisi",
+     "durum": "var",
+     "sure_gun": 2
+    }
+   ],
+   "saniye": 10.5
+  },
+  {
+   "id": 19,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"bas_donmesi\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"hafta\"},{\"belirti\":\"bayilma\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "bas_donmesi",
+     "durum": "var",
+     "sure_gun": 7
+    },
+    {
+     "belirti": "bayilma",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 10.4
+  },
+  {
+   "id": 20,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"sac_dokulmesi\",\"durum\":\"var\",\"sure_sayi\":5,\"sure_birim\":\"ay\"},{\"belirti\":\"kilo_alma\",\"durum\":\"var\",\"sure_sayi\":5,\"sure_birim\":\"ay\"},{\"belirti\":\"ates\",\"durum\":\"var\",\"sure_sayi\":5,\"sure_birim\":\"ay\"}]}",
+   "tahmin": [
+    {
+     "belirti": "sac_dokulmesi",
+     "durum": "var",
+     "sure_gun": 150
+    },
+    {
+     "belirti": "kilo_alma",
+     "durum": "var",
+     "sure_gun": 150
+    },
+    {
+     "belirti": "ates",
+     "durum": "var",
+     "sure_gun": 150
+    }
+   ],
+   "saniye": 13.4
+  },
+  {
+   "id": 21,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"bulanik_gorme\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"hafta\"},{\"belirti\":\"agiz_kurulugu\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"hafta\"}]}",
+   "tahmin": [
+    {
+     "belirti": "bulanik_gorme",
+     "durum": "var",
+     "sure_gun": 7
+    },
+    {
+     "belirti": "agiz_kurulugu",
+     "durum": "var",
+     "sure_gun": 7
+    }
+   ],
+   "saniye": 10.9
+  },
+  {
+   "id": 22,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"siskinlik\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"ay\"},{\"belirti\":\"kabizlik\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"ay\"}]}",
+   "tahmin": [
+    {
+     "belirti": "siskinlik",
+     "durum": "var",
+     "sure_gun": 60
+    },
+    {
+     "belirti": "kabizlik",
+     "durum": "var",
+     "sure_gun": 60
+    }
+   ],
+   "saniye": 9.9
+  },
+  {
+   "id": 23,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"gogus_agrisi\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "gogus_agrisi",
+     "durum": "var",
+     "sure_gun": 3
+    }
+   ],
+   "saniye": 7.3
+  },
+  {
+   "id": 24,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"gece_terlemesi\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"ay\"}]}",
+   "tahmin": [
+    {
+     "belirti": "gece_terlemesi",
+     "durum": "var",
+     "sure_gun": 30
+    }
+   ],
+   "saniye": 7.3
+  },
+  {
+   "id": 25,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"cok_acikma\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"kilo_kaybi\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "cok_acikma",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "kilo_kaybi",
+     "durum": "yok",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 10.4
+  },
+  {
+   "id": 26,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"kasinti\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"hafta\"},{\"belirti\":\"uykusuzluk\",\"durum\":\"var\",\"sure_sayi\":3,\"sure_birim\":\"hafta\"}]}",
+   "tahmin": [
+    {
+     "belirti": "kasinti",
+     "durum": "var",
+     "sure_gun": 21
+    },
+    {
+     "belirti": "uykusuzluk",
+     "durum": "var",
+     "sure_gun": 21
+    }
+   ],
+   "saniye": 10.4
+  },
+  {
+   "id": 27,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"halsizlik\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"ates\",\"durum\":\"yok\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"karin_agrisi\",\"durum\":\"var\",\"sure_sayi\":2,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "halsizlik",
+     "durum": "yok",
+     "sure_gun": null
+    },
+    {
+     "belirti": "ates",
+     "durum": "yok",
+     "sure_gun": null
+    },
+    {
+     "belirti": "karin_agrisi",
+     "durum": "var",
+     "sure_gun": 2
+    }
+   ],
+   "saniye": 13.8
+  },
+  {
+   "id": 28,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"kas_agrisi\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"gun\"},{\"belirti\":\"ates\",\"durum\":\"var\",\"sure_sayi\":1,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "kas_agrisi",
+     "durum": "var",
+     "sure_gun": 1
+    },
+    {
+     "belirti": "ates",
+     "durum": "var",
+     "sure_gun": 1
+    }
+   ],
+   "saniye": 10.1
+  },
+  {
+   "id": 29,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"carpinti\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null}]}",
+   "tahmin": [
+    {
+     "belirti": "carpinti",
+     "durum": "var",
+     "sure_gun": null
+    }
+   ],
+   "saniye": 6.6
+  },
+  {
+   "id": 30,
+   "ham": "{\"belirtiler\":[{\"belirti\":\"bulanti\",\"durum\":\"var\",\"sure_sayi\":null,\"sure_birim\":null},{\"belirti\":\"istahsizlik\",\"durum\":\"var\",\"sure_sayi\":5,\"sure_birim\":\"gun\"}]}",
+   "tahmin": [
+    {
+     "belirti": "bulanti",
+     "durum": "var",
+     "sure_gun": null
+    },
+    {
+     "belirti": "istahsizlik",
+     "durum": "var",
+     "sure_gun": 5
+    }
+   ],
+   "saniye": 10.0
+  }
+ ]
+}
